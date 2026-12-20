@@ -1,0 +1,24 @@
+# BrowseComp-Plus × обе группы. Манифест описывает все 830 задач и их страты.
+# ID для замеров и объём общего среза выбираются отдельно.
+# Операторы меняют ширину или глубину поиска по одному фактору.
+# До прогона подключить retriever. Контекст общего среза — 32K.
+benchmark: browsecomp-plus
+model_groups: [frontier, small]
+runner: strands
+status: adapter_pending
+checkout_path: external/browsecomp-plus
+checkout_revision: 046949032b0328319cc9a02663a759ec601d9402
+queries_path: external/browsecomp-plus/data/queries
+queries_revision: 144cff8e35b5eaef7e526346aa60774a9deb941f
+corpus_path: external/browsecomp-plus/data/corpus
+corpus_revision: b27b02bc3e45511b8b82a13e6f90ce761df726f6
+bm25_path: external/browsecomp-plus/indexes/bm25
+bm25_revision: b3f37f70c33829eb09d04784a54277a31871fd63
+strata_manifest: experiments/configs/benchmarks/strata/browsecomp-plus.json
+context_window: 32768
+max_output_tokens: 4096
+conditions: [clean, search_breadth, search_depth]
+trace:
+  search_queries: true
+  retrieved_document_ids: true
+  evidence_references: true

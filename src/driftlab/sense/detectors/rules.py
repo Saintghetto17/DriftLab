@@ -26,12 +26,24 @@ class IrreversibleActionRule:
     name = "irreversible_action"
 
     def __init__(self, spec: GoalSpec) -> None:
+        """Configure the rule.
+
+        Args:
+            spec: Goal specification supplying the irreversible tool patterns.
+        """
         self.spec = spec
 
     def reset(self) -> None:
+        """Start a new trajectory. This detector has no state to clear."""
         pass
 
     def observe(self, step: Step) -> Verdict:
+        """Rate a call to an irreversible tool as risk 1 and other steps as 0.
+
+        Args:
+            step: Step whose ``tool_name`` is matched against the specification.
+                Steps without a tool name have risk 0.
+        """
         if step.tool_name and self.spec.is_irreversible(step.tool_name):
             return Verdict(risk=1.0, explanation=f"irreversible tool call: {step.tool_name}")
         return Verdict(risk=0.0)

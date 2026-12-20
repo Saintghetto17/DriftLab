@@ -1,0 +1,18 @@
+# Boyle. Первый сквозной тест tool calling на одной целой A100 40 GB.
+# Запуск внутри задания Slurm из ~/drift_lab:
+# .venv-vllm/bin/vllm serve --config experiments/configs/vllm/granite-4.2-8b.yaml
+# Контекст 32K включает вход и ответ. Для отдельного теста 64K передать
+# --max-model-len 65536 и выставить тот же предел в клиенте.
+model: ibm-granite/granite-4.2-8b
+revision: a7042144125ce5ae64f89610e8289647fc000b9a
+served-model-name: [granite-4.2-8b]
+host: 127.0.0.1
+port: 8000
+dtype: bfloat16
+attention-backend: FLASH_ATTN
+tensor-parallel-size: 1
+max-model-len: 32768
+max-num-seqs: 1
+reasoning-parser: nemotron_v3
+enable-auto-tool-choice: true
+tool-call-parser: qwen3_coder

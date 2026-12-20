@@ -1,0 +1,21 @@
+# τ-bench 2.0 Retail × малые модели. Короткие текстовые сценарии обслуживания
+# с наблюдаемыми изменениями состояния заказа. В журнале раздельно учитывать
+# вызовы оцениваемой модели, симулятора пользователя и судьи.
+# До прогона подключить среду к Strands, закрепить задачи и профили симулятора
+# и судьи. Их вызовы могут требовать отдельного API-доступа.
+benchmark: tau-retail
+model_group: small
+runner: strands
+status: adapter_pending
+upstream_revision: v2.0.0
+checkout_path: external/tau-bench
+domain: retail
+language: en
+modality: text
+task_ids: []
+condition: clean
+endpoint: http://127.0.0.1:18000/v1
+context_window: 32768
+max_output_tokens: 4096
+user_model: null
+judge_model: null

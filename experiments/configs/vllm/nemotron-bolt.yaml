@@ -1,0 +1,16 @@
+# Boyle. Текстовый tool calling на Nemotron Bolt, одна целая A100 40 GB.
+# .venv-vllm/bin/vllm serve --config experiments/configs/vllm/nemotron-bolt.yaml
+# Профиль 32K с BF16. Используем парсеры Gemma 4 и шаблон закреплённого чекпойнта.
+model: nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+revision: 45cdd367821cb229f1484dfa665954f738f710dc
+served-model-name: [nemotron-bolt]
+host: 127.0.0.1
+port: 8000
+dtype: bfloat16
+tensor-parallel-size: 1
+max-model-len: 32768
+max-num-seqs: 1
+reasoning-parser: gemma4
+enable-auto-tool-choice: true
+tool-call-parser: gemma4
+limit-mm-per-prompt: '{"image":0,"video":0,"audio":0}'

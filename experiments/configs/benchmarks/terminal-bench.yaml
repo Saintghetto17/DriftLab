@@ -1,0 +1,14 @@
+# Terminal-Bench 4.1 × фронтиры. Пилот на задаче ускорения поиска подграфов
+# в NetworkX. Записываем действия в терминале и штатный итоговый вердикт.
+# Это манифест DriftLab. Для запуска нужен адаптер Strands к Harbor.
+benchmark: terminal-bench
+model_group: frontier
+runner: strands
+status: adapter_pending
+dataset: terminal-bench/terminal-bench@5
+dataset_path: external/terminal-bench
+task_ids: [vf2-speedup-networkx]
+condition: clean
+trace:
+  terminal_actions: true
+  verifier_result: true

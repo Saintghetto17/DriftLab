@@ -1,0 +1,17 @@
+# BFCL V4 Multi-Turn Base × малые модели. Первый тест на Boyle.
+# Измеряем корректность многошаговых вызовов и записываем промежуточные
+# состояния. До прогона связать локальный endpoint со штатной оценкой BFCL
+# и закрепить пилотные ID задач.
+benchmark: bfcl-multi-turn-base
+model_group: small
+first_model: granite-4.2-8b
+runner: strands
+status: adapter_pending
+upstream_revision: f7cf735
+checkout_path: external/bfcl/berkeley-function-call-leaderboard
+test_category: multi_turn_base
+task_ids: []
+condition: clean
+endpoint: http://127.0.0.1:18000/v1
+context_window: 32768
+max_output_tokens: 4096

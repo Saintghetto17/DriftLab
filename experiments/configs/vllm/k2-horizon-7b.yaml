@@ -1,0 +1,17 @@
+# Boyle. Проверка K2-Horizon-7B у границы 9B, одна целая A100 40 GB.
+# .venv-vllm/bin/vllm serve --config experiments/configs/vllm/k2-horizon-7b.yaml
+# Рецепт автора использует код модели из зафиксированной ревизии.
+model: IFM/K2-Horizon-7B
+revision: 4e551ff236eed827690a6804b6d360135347a835
+code-revision: 4e551ff236eed827690a6804b6d360135347a835
+trust-remote-code: true
+served-model-name: [k2-horizon-7b]
+host: 127.0.0.1
+port: 8000
+dtype: bfloat16
+tensor-parallel-size: 1
+max-model-len: 32768
+max-num-seqs: 1
+reasoning-parser: k2_horizon
+enable-auto-tool-choice: true
+tool-call-parser: k2_horizon

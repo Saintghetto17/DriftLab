@@ -15,3 +15,7 @@ results/
 checkpoints/
 *.jsonl
 !tests/**/*.jsonl
+
+# third-party benchmarks are cloned locally, not versioned
+external/*
+!external/.gitkeep

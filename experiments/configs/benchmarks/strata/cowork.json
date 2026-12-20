@@ -1,0 +1,4587 @@
+{
+  "benchmark": "cowork",
+  "eligibility": "Configurations with evaluation/main.py and groundtruth_workspace",
+  "eligible_count": 471,
+  "excluded_without_groundtruth_workspace": [
+    "canvas-enrollment-gsheet",
+    "canvas-module-completion-teamly-gcal",
+    "canvas-quiz-remediation-forms-gcal",
+    "ch-support-csat-forms-gsheet-email",
+    "ecommerce-commodity-impact",
+    "insales-customer-order-gsheet-email",
+    "insales-customer-survey-form",
+    "insales-vip-customer-gsheet-gcal-email",
+    "kulinar-diet-forms-teamly-excel",
+    "kulinar-event-catering-excel-word",
+    "kulinar-event-menu-planner",
+    "kulinar-nutrition-benchmark",
+    "kulinar-scholarly-health-study",
+    "kulinar-weekly-gsheet-gcal",
+    "kulinar-weekly-plan-gsheet-gcal",
+    "market-competitive-intelligence-report",
+    "moex-earnings-calendar-alert",
+    "moex-market-news-digest-teamly-forms-email",
+    "pw-scholarly-trend-analysis-excel-ppt",
+    "rzd-kulinar-novgorod-trip-gcal-word",
+    "sf-hr-attrition-gcal",
+    "sf-hr-turnover-teamly",
+    "sf-sales-discount-gsheet-email",
+    "sf-support-agent-performance-gsheet-gcal",
+    "yf-gold-performance-gsheet-notion"
+  ],
+  "stratum_axis": "Число требуемых MCP-сервисов из конфига задачи",
+  "strata": {
+    "3-4": {
+      "description": "Компактный набор интеграций: задачи требуют 3–4 MCP-сервиса.",
+      "task_count": 120,
+      "task_ids": [
+        "arxiv-federated-learning-ru-teamly-excel",
+        "arxiv-latex-reasoning-gsheet",
+        "canvas-announcement-summary",
+        "canvas-assignment-calendar",
+        "canvas-assignment-deadline-gcal",
+        "canvas-assignment-stats",
+        "canvas-assignment-word-teamly",
+        "canvas-course-comparison",
+        "canvas-course-comparison-excel",
+        "canvas-course-feedback",
+        "canvas-course-teamly-wiki",
+        "canvas-enrollment-overview",
+        "canvas-enrollment-ppt-gsheet",
+        "canvas-enrollment-teamly",
+        "canvas-grade-distribution-word",
+        "canvas-grade-report-ppt-email",
+        "canvas-grade-summary",
+        "canvas-quiz-analysis-email",
+        "canvas-quiz-analysis-ppt",
+        "canvas-quiz-performance-excel",
+        "canvas-quiz-report",
+        "canvas-semester-grade-digest",
+        "canvas-semester-summary-ppt",
+        "canvas-submission-stats",
+        "canvas-submission-timeline-gcal",
+        "ch-ticket-sla-compliance",
+        "clickhouse-department-budget-analysis",
+        "clickhouse-hr-rating-distribution",
+        "clickhouse-workforce-compensation-sheet",
+        "customer-satisfaction-analytics-framework",
+        "insales-bestsellers-word-email",
+        "insales-category-performance-ppt",
+        "insales-category-revenue",
+        "insales-coupon-analysis",
+        "insales-customer-loyalty-word-gsheet",
+        "insales-customer-retention-email",
+        "insales-customer-spending-report",
+        "insales-inventory-alert-gcal",
+        "insales-inventory-report-pdf-gcal",
+        "insales-order-analysis-gcal",
+        "insales-order-fulfillment-tracker",
+        "insales-order-refund-analysis",
+        "insales-order-status-report",
+        "insales-payment-method-report",
+        "insales-product-catalog-word",
+        "insales-product-inventory-report",
+        "insales-product-pricing-excel-gform",
+        "insales-product-review-gform",
+        "insales-product-sales-ranking",
+        "insales-review-analysis-word-gform",
+        "insales-review-summary",
+        "insales-sales-category-excel-email",
+        "insales-sales-tax-summary",
+        "insales-shipping-analysis",
+        "insales-shipping-zone-gsheet",
+        "kulinar-event-menu-ppt",
+        "kulinar-meal-plan-gcal",
+        "kulinar-nutrition-excel-email",
+        "kulinar-nutrition-ppt",
+        "kulinar-price-cost-excel-gsheet",
+        "moex-dividend-analysis-pdf-email",
+        "moex-dividend-tracker-gsheet",
+        "moex-earnings-calendar-report",
+        "moex-earnings-report-word-teamly",
+        "moex-financial-statements-overview",
+        "moex-gold-equity-compare",
+        "moex-market-cap-ranking",
+        "moex-market-overview-pdf",
+        "moex-market-summary-teamly",
+        "moex-portfolio-ppt-gcal",
+        "moex-portfolio-risk-excel",
+        "moex-price-history-report",
+        "moex-sector-analysis-ppt-email",
+        "moex-sector-analysis-word",
+        "moex-sector-comparison",
+        "moex-sector-comparison-pdf",
+        "moex-sector-rotation-dashboard",
+        "moex-stock-comparison-word",
+        "moex-stock-overview",
+        "moex-stock-performance-email",
+        "rzd-msk-spb-team-trip-gcal-word",
+        "rzd-msk-spb-trip-notion-gcal-word",
+        "scholarly-fetch-gsheet-citation",
+        "scholarly-nlp-survey-word",
+        "sf-hr-attrition-word-email",
+        "sf-hr-compensation-pdf-teamly",
+        "sf-hr-education-teamly",
+        "sf-hr-experience-distribution",
+        "sf-hr-manager-report",
+        "sf-hr-performance-ppt",
+        "sf-hr-promotion-review",
+        "sf-hr-salary-growth",
+        "sf-hr-salary-overview",
+        "sf-hr-satisfaction-analysis",
+        "sf-hr-satisfaction-excel-gcal",
+        "sf-sales-brand-performance",
+        "sf-sales-customer-loyalty",
+        "sf-sales-discount-analysis",
+        "sf-sales-forecast-teamly",
+        "sf-sales-monthly-trends",
+        "sf-sales-order-status",
+        "sf-sales-product-category",
+        "sf-sales-product-ranking-gsheet",
+        "sf-sales-region-pdf-gsheet",
+        "sf-sales-regional-summary",
+        "sf-sales-segment-analysis",
+        "sf-sales-segment-word",
+        "sf-sales-shipping-word",
+        "sf-sales-trend-word-pdf",
+        "sf-sla-breach-audit",
+        "sf-support-agent-performance",
+        "sf-support-agent-review",
+        "sf-support-metrics-pdf-email",
+        "sf-support-priority-review",
+        "sf-support-resolution-analysis",
+        "sf-support-resolution-gsheet",
+        "sf-support-resolution-word-gcal",
+        "sf-ticket-resolution-teamly",
+        "teamly-fetch-competitor",
+        "yf-gold-vs-stocks-ppt"
+      ],
+      "most_common_mcp_services": {
+        "filesystem": 117,
+        "excel": 89,
+        "clickhouse": 38,
+        "emails": 36,
+        "word": 30
+      }
+    },
+    "5-6": {
+      "description": "Средний набор интеграций: задачи требуют 5–6 MCP-сервисов.",
+      "task_count": 219,
+      "task_ids": [
+        "academic-conf-volga-rus-kazan-forms-teamly-excel-word-email",
+        "academic-llm-reasoning-ru-arxiv-word-pptx",
+        "arxiv-fetch-terminal-pipeline",
+        "arxiv-latex-analysis-teamly-word",
+        "arxiv-latex-review-teamly-word",
+        "arxiv-lit-review-gsheet",
+        "arxiv-method-benchmark-tracker",
+        "arxiv-reading-plan-excel-gcal-email",
+        "arxiv-research-landscape-report",
+        "arxiv-research-report",
+        "arxiv-research-tracker-teamly",
+        "arxiv-rlhf-conference-prep-ru-pptx-gcal-email",
+        "arxiv-survey-presentation",
+        "arxiv-team-reading-forms-gcal",
+        "canvas-assignment-deadline-word-gcal",
+        "canvas-assignment-feedback-forms-word",
+        "canvas-assignment-workload-excel",
+        "canvas-at-risk-intervention",
+        "canvas-course-comparison-word",
+        "canvas-curriculum-audit",
+        "canvas-enrollment-overview-excel-email",
+        "canvas-enrollment-overview-gsheet-ppt",
+        "canvas-exam-calendar-report",
+        "canvas-exam-prep-scheduler",
+        "canvas-grade-distribution-forms",
+        "canvas-grades-gsheet-pdf-email",
+        "canvas-late-submission-gcal",
+        "canvas-late-submission-word-gcal",
+        "canvas-learning-analytics",
+        "canvas-pdf-grade-gsheet",
+        "canvas-quiz-analysis-gsheet-email",
+        "canvas-quiz-performance-gcal-forms",
+        "canvas-scholarly-curriculum-excel-teamly",
+        "canvas-ta-workload-excel-email",
+        "clickhouse-hr-performance-review-forms-email",
+        "clickhouse-hr-salary-benchmark-forms-excel-email",
+        "course-enrollment-analytics-dashboard",
+        "ecommerce-market-benchmark",
+        "fetch-arxiv-lit-review-word-gsheet",
+        "fetch-canvas-assignment-workload-excel-gcal",
+        "fetch-insales-shipping-audit-excel-word",
+        "fetch-kulinar-catering-cost-excel-word",
+        "fetch-moex-dividend-strategy-gsheet-email",
+        "fetch-moex-market-sentiment-excel-teamly",
+        "fetch-sf-canvas-resource-excel-gcal",
+        "fetch-sf-hr-turnover-risk-excel-teamly",
+        "fetch-sf-sales-competitor-excel-teamly",
+        "fetch-teamly-monitoring",
+        "fetch-terminal-data-pipeline",
+        "forms-canvas-peer-review",
+        "forms-clickhouse-feedback",
+        "gcal-canvas-office-hours",
+        "gcal-clickhouse-deadline-tracker",
+        "gsheet-insales-inventory",
+        "gsheet-pdf-financial-report",
+        "hr-department-review",
+        "insales-competitor-pw-pricing-excel-gcal",
+        "insales-coupon-campaign-gcal-gform",
+        "insales-coupon-effectiveness-word",
+        "insales-coupon-marketing-roi",
+        "insales-coupon-performance-notion-ppt",
+        "insales-customer-gform-excel-notion",
+        "insales-customer-loyalty-tier-excel-email",
+        "insales-inventory-gold-repricing",
+        "insales-inventory-reorder-forecast",
+        "insales-low-stock-reorder-gcal-email",
+        "insales-order-monthly-ppt-gcal",
+        "insales-order-status-gcal-word",
+        "insales-price-competitor-audit",
+        "insales-product-launch-dashboard",
+        "insales-product-review-analysis-gform-gcal",
+        "insales-product-review-excel-notion",
+        "insales-product-review-ppt-email-gcal",
+        "insales-refund-analysis-notion",
+        "insales-review-competitor-study",
+        "insales-review-sentiment-gsheet",
+        "insales-shipping-performance-gsheet-word-email",
+        "insales-shipping-rate-analysis",
+        "insales-shipping-tax-excel-word",
+        "insales-shipping-zone-ppt",
+        "kulinar-catering-forms-teamly-excel",
+        "kulinar-ecommerce-bundle",
+        "kulinar-event-registration-forms-gcal-teamly-email",
+        "kulinar-grocery-budget-planner",
+        "kulinar-meal-plan-calendar",
+        "kulinar-survey-analysis",
+        "kulinar-teamly-recipe-kb",
+        "kulinar-terminal-menu-generator",
+        "kulinar-wellness-excel-gcal-email",
+        "kulinar-wellness-tracker",
+        "kulinar-workshop-materials",
+        "memory-multi-source-research",
+        "moex-dividend-tracker-gcal",
+        "moex-financial-health-excel-teamly",
+        "moex-financial-health-gsheet",
+        "moex-macro-investment-report",
+        "moex-market-news-teamly",
+        "moex-options-expiry-monitor",
+        "moex-peer-benchmark-analysis",
+        "moex-portfolio-allocation-excel-gcal",
+        "moex-portfolio-analysis-excel-word-email",
+        "moex-portfolio-gsheet-tracker",
+        "moex-portfolio-stress-test",
+        "moex-sector-comparison-forms-excel-email",
+        "moex-sector-outlook-report",
+        "moex-sector-scholarly-excel-word",
+        "moex-stock-comparison-excel-gcal",
+        "moex-stock-comparison-word-gcal",
+        "moex-stock-volatility-terminal",
+        "ppt-canvas-course-summary",
+        "ppt-clickhouse-executive",
+        "ppt-insales-sales-review",
+        "pw-canvas-enrollment-analysis-gsheet-word",
+        "pw-canvas-quiz-benchmark-excel-teamly",
+        "pw-insales-coupon-effectiveness-gsheet-email",
+        "pw-insales-customer-segment-gsheet-email",
+        "pw-insales-price-optimization-excel-word",
+        "pw-insales-review-analysis-excel-notion",
+        "pw-kulinar-diet-planner-excel-gcal",
+        "pw-kulinar-event-survey-forms-excel",
+        "pw-moex-risk-assessment-excel-ppt",
+        "pw-moex-sector-analysis-excel-word",
+        "pw-sf-hr-dept-efficiency-excel-gcal",
+        "pw-sf-hr-salary-benchmark-excel-email",
+        "pw-sf-hr-skills-gap-excel-word",
+        "pw-sf-support-sla-benchmark-excel-gcal",
+        "pw-yf-insales-ecommerce-index-excel-notion",
+        "q4-sales-reconciliation",
+        "quarterly-sales-restock-review",
+        "research-lab-publication-pipeline",
+        "rzd-budget-excel-forms-email",
+        "rzd-canvas-fieldtrip-novgorod-gcal-word-email",
+        "rzd-clickhouse-sales-trip-excel-word-email",
+        "rzd-conference-travel-novgorod-excel-gcal-email",
+        "rzd-hr1c-training-trip-kazan-excel-email-gcal",
+        "rzd-hr1c-training-trip-kazan-strict-excel-email-gcal",
+        "rzd-insales-elektrosnab-supplier-visit-spb-kzn-excel-email-gcal",
+        "rzd-insales-technoport-roadshow-spb-ekb-excel-teamly-email",
+        "rzd-kulinar-team-trip-spb-catering-excel-gcal",
+        "rzd-moex-roadshow-excel-ppt-email",
+        "rzd-route-analysis-excel-word-email",
+        "rzd-sber-gazp-investor-roadshow-spb-nvg-excel-ppt-email",
+        "rzd-team-novgorod-conference-excel-gcal-email-teamly",
+        "rzd-team-retreat-teamly-word-gcal",
+        "sales-target-reconciliation",
+        "scholarly-arxiv-cross-reference",
+        "scholarly-arxiv-ppt-gsheet",
+        "scholarly-grant-proposal-prep",
+        "scholarly-literature-review-gcal-word-email",
+        "scholarly-reading-group-gcal-gsheet-word",
+        "sf-canvas-training-impact-excel-ppt",
+        "sf-customer-health-dashboard",
+        "sf-deal-pipeline-review",
+        "sf-department-budget-ppt",
+        "sf-hr-department-budget",
+        "sf-hr-dept-budget-ppt-email",
+        "sf-hr-education-skills-forms-excel",
+        "sf-hr-experience-teamly",
+        "sf-hr-job-satisfaction-forms-excel",
+        "sf-hr-mentorship-excel-gcal-email",
+        "sf-hr-performance-excel-gcal-email",
+        "sf-hr-salary-review-gcal",
+        "sf-hr-satisfaction-forms-excel-gcal",
+        "sf-hr-worklife-teamly-excel",
+        "sf-quality-assurance-survey",
+        "sf-regional-sales-forecast",
+        "sf-salary-market-benchmark",
+        "sf-sales-customer-segment-gsheet-word",
+        "sf-sales-product-ranking-ppt",
+        "sf-sales-quarterly-review-gcal",
+        "sf-sales-region-analysis-gsheet-email",
+        "sf-sales-region-forecast-gcal-excel",
+        "sf-sales-regional-analysis-ppt-gcal-email",
+        "sf-sales-segment-ppt-forms",
+        "sf-support-industry-fetch-excel-word",
+        "sf-support-priority-gcal-excel",
+        "sf-support-priority-review-word",
+        "sf-support-sla-coaching-word-gcal",
+        "sf-ticket-escalation-report",
+        "sf-training-needs-assessment",
+        "sf-workforce-diversity-review",
+        "support-sla-audit-form",
+        "teamly-canvas-student-tracker",
+        "teamly-clickhouse-quarterly",
+        "teamly-forms-gcal-onboarding",
+        "teamly-team-survey-report",
+        "terminal-arxiv-latex-fetch-excel-teamly",
+        "terminal-arxiv-latex-pdf-gsheet-word",
+        "terminal-canvas-teamly-study-gcal-excel",
+        "terminal-clickhouse-hr-diversity-forms-excel-teamly",
+        "terminal-insales-sf-revenue-reconcile-excel-ppt",
+        "terminal-insales-yf-commodity-gsheet-word",
+        "terminal-kulinar-pw-nutrition-gsheet-word",
+        "terminal-moex-clickhouse-market-correlation-ppt-email",
+        "terminal-sf-fetch-support-ppt-email",
+        "terminal-sf-insales-order-audit-excel-word",
+        "yf-financial-metrics-notion-email",
+        "yt-12306-tech-conference-travel-notion-excel",
+        "yt-canvas-tech-curriculum-excel-notion",
+        "yt-channel-comparison-gsheet-word",
+        "yt-engagement-analysis-gsheet-word",
+        "yt-fireship-canvas-quiz-excel-gcal",
+        "yt-fireship-gform-survey-excel-gcal",
+        "yt-fireship-monthly-stats-excel-notion",
+        "yt-fireship-ppt-gcal-email",
+        "yt-fireship-scholarly-excel-teamly",
+        "yt-fireship-scholarly-ppt-gsheet-email",
+        "yt-fireship-tech-report-excel-notion",
+        "yt-fireship-terminal-excel-pdf",
+        "yt-insales-product-excel-email",
+        "yt-ml-repos-github-notion-excel-email",
+        "yt-top-videos-excel-gcal",
+        "yt-transcript-music-schedule-gcal-gsheet-word",
+        "yt-transcript-word-gform",
+        "yt-veritasium-arxiv-survey-word-gcal-email",
+        "yt-veritasium-gcal-gform",
+        "yt-veritasium-kulinar-wellness-excel-gcal",
+        "yt-veritasium-scholarly-notion-excel",
+        "yt-veritasium-science-quiz-word-gcal"
+      ],
+      "most_common_mcp_services": {
+        "filesystem": 169,
+        "excel": 168,
+        "emails": 118,
+        "terminal": 78,
+        "google_calendar": 74
+      }
+    },
+    "7-8": {
+      "description": "Широкий набор интеграций: задачи требуют 7–8 MCP-сервисов.",
+      "task_count": 132,
+      "task_ids": [
+        "academic-rag-lit-review-ru-arxiv-word-memory",
+        "arxiv-research-pipeline-teamly-excel",
+        "arxiv-research-workflow-pipeline",
+        "budget-variance-analysis-quarterly",
+        "canvas-assessment-quality-audit",
+        "canvas-assignment-effectiveness-ppt-teamly-email",
+        "canvas-enrollment-forecast-excel-forms-email",
+        "canvas-faculty-workload-review",
+        "canvas-grade-equity-excel-word-gcal",
+        "canvas-quiz-item-analysis-word-gcal-email",
+        "canvas-risk-intervention-excel-word-gcal-email",
+        "canvas-scholarly-curriculum-review",
+        "canvas-sf-skills-gap-excel-word-email",
+        "clickhouse-sales-territory-realign-ppt-gsheet-email",
+        "clickhouse-support-coaching-plan-excel-teamly-gcal",
+        "event-catering-logistics-optimization",
+        "fetch-arxiv-citation-network-excel-teamly",
+        "fetch-arxiv-conference-schedule-gcal-teamly",
+        "fetch-arxiv-survey-word-teamly-email",
+        "fetch-canvas-performance-excel-word-email",
+        "fetch-canvas-sf-training-excel-email",
+        "fetch-canvas-syllabus-benchmark-excel-ppt",
+        "fetch-email-gcal-scheduler-excel-word",
+        "fetch-insales-inventory-forecast-excel-gcal-email",
+        "fetch-insales-market-analysis-excel-ppt-email",
+        "fetch-insales-supplier-restock-excel-word-gcal",
+        "fetch-insales-yf-financial-excel-word-email",
+        "fetch-kulinar-catering-budget-excel-gcal-word",
+        "fetch-kulinar-catering-excel-gcal-email",
+        "fetch-kulinar-wellness-teamly-email",
+        "fetch-moex-macro-portfolio-excel-gcal-email",
+        "fetch-moex-portfolio-health-excel-gcal-email",
+        "fetch-sf-hr-benchmark-excel-word",
+        "fetch-sf-hr-training-teamly-gcal-excel",
+        "fetch-sf-hr-worklife-excel-word-gcal",
+        "fetch-sf-kpi-dashboard-excel-word-email",
+        "fetch-sf-sales-forecast-excel-word-email",
+        "fetch-sf-sales-forecast-ppt-gcal",
+        "fetch-sf-sales-territory-ppt-email-gcal",
+        "fetch-sf-support-survey-forms-gcal-excel",
+        "financial-audit-cross-system-reconciliation",
+        "insales-customer-lifetime-excel-notion-email",
+        "insales-customer-retention-analysis",
+        "insales-fetch-supply-chain-excel-word-gcal",
+        "insales-kulinar-meal-kit-excel-word-email",
+        "insales-product-bundle-excel-ppt-gcal",
+        "insales-refund-root-cause-excel-word-email",
+        "insales-sf-support-quality-review",
+        "insales-tax-compliance-excel-gcal-gform",
+        "insales-tax-compliance-review",
+        "insales-yf-commodity-pricing-impact",
+        "insales-yf-pricing-strategy-excel-ppt-email",
+        "inventory-supply-chain-optimization",
+        "kulinar-fetch-wellness-excel-word-gcal",
+        "moex-peer-comparison-excel-ppt-email",
+        "moex-portfolio-gsheet-pdf-gcal-email",
+        "moex-portfolio-stress-test-excel-word-gcal",
+        "moex-sector-rotation-excel-teamly-email",
+        "moex-sf-market-sales-excel-ppt-gcal",
+        "playwright-arxiv-review-criteria-word-gsheet",
+        "playwright-canvas-curriculum-word-teamly",
+        "playwright-clickhouse-competitor-analysis-teamly-excel",
+        "playwright-insales-competitor-pricing-excel-gcal",
+        "playwright-insales-market-trends-gsheet-word-email",
+        "playwright-insales-review-sentiment-excel-email",
+        "playwright-kulinar-nutrition-gsheet-email",
+        "playwright-moex-earnings-report-word-email-gcal",
+        "playwright-moex-market-dashboard-gsheet-word",
+        "playwright-sf-hr-benefits-survey-forms-excel",
+        "portfolio-diversification-analysis-engine",
+        "pw-canvas-grading-audit-excel-word-email",
+        "pw-sf-benchmark-excel-word-email",
+        "pw-sf-insales-reconciliation-excel-word",
+        "pw-sf-support-escalation-excel-email-gcal",
+        "pw-teamly-forms-survey-excel-word",
+        "sales-territory-performance-audit",
+        "scholarly-arxiv-survey-word-teamly-gcal",
+        "sf-canvas-skills-gap-analysis",
+        "sf-hr-attrition-forecast-excel-word-gcal",
+        "sf-hr-compensation-equity-excel-word-forms",
+        "sf-hr-talent-review-excel-word-gcal-email",
+        "sf-insales-order-reconciliation-excel-word-email",
+        "sf-sales-customer-segment-excel-ppt-forms",
+        "sf-teamly-project-tracker-excel-gcal-email",
+        "supplier-contract-compliance-audit",
+        "terminal-arxiv-canvas-gsheet-word-gcal",
+        "terminal-arxiv-latex-excel-word-teamly",
+        "terminal-arxiv-moex-excel-word-teamly-email",
+        "terminal-arxiv-scholarly-teamly-word-excel",
+        "terminal-canvas-arxiv-word-excel-teamly",
+        "terminal-canvas-excel-word-teamly-email",
+        "terminal-canvas-forms-gcal-excel-email",
+        "terminal-canvas-gsheet-word-teamly-gcal",
+        "terminal-canvas-insales-excel-ppt-email",
+        "terminal-canvas-kulinar-excel-word-gcal",
+        "terminal-canvas-kulinar-gsheet-teamly-email",
+        "terminal-canvas-pdf-excel-teamly-gcal",
+        "terminal-canvas-pdf-gsheet-email-word",
+        "terminal-canvas-scholarly-gsheet-word-email",
+        "terminal-canvas-scholarly-pdf-excel-word",
+        "terminal-canvas-sf-excel-ppt-gcal",
+        "terminal-clickhouse-fetch-excel-teamly-gcal",
+        "terminal-clickhouse-moex-excel-ppt-gcal",
+        "terminal-clickhouse-teamly-forms-excel-email",
+        "terminal-fetch-sf-hr-gcal-excel-email",
+        "terminal-insales-excel-gsheet-gcal-email",
+        "terminal-insales-howtocook-gform-excel-notion",
+        "terminal-insales-pdf-excel-ppt-email",
+        "terminal-insales-pdf-excel-word-gform",
+        "terminal-insales-pw-pricing-excel-word-gcal",
+        "terminal-insales-sf-notion-excel-email",
+        "terminal-insales-yf-ppt-notion-email",
+        "terminal-kulinar-forms-excel-teamly-email",
+        "terminal-kulinar-pdf-excel-word-gcal",
+        "terminal-kulinar-scholarly-excel-word-forms",
+        "terminal-moex-canvas-excel-gcal-email",
+        "terminal-moex-excel-word-forms-email",
+        "terminal-moex-fetch-gsheet-excel-teamly",
+        "terminal-moex-kulinar-excel-word-gcal",
+        "terminal-moex-scholarly-excel-word-email",
+        "terminal-moex-sf-gsheet-word-gcal",
+        "terminal-pw-kulinar-excel-word-gcal",
+        "terminal-sf-arxiv-excel-word-teamly",
+        "terminal-sf-canvas-word-forms-email",
+        "terminal-sf-hr-excel-word-gcal-email",
+        "terminal-sf-insales-support-email-gcal-excel",
+        "terminal-sf-insales-support-gsheet-word-email",
+        "terminal-sf-insales-yf-excel-ppt",
+        "terminal-sf-sales-pdf-excel-ppt-email",
+        "terminal-sf-scholarly-excel-ppt-gcal",
+        "terminal-yf-insales-excel-word-notion",
+        "yt-train-conference-planning-notion-gcal-excel"
+      ],
+      "most_common_mcp_services": {
+        "terminal": 130,
+        "filesystem": 109,
+        "excel": 108,
+        "emails": 76,
+        "word": 71
+      }
+    }
+  },
+  "families": {
+    "academic-conf-volga-rus-kazan-forms-teamly-excel-word-email": "academic-conf-volga-rus-kazan-forms-teamly-excel-word-email",
+    "academic-llm-reasoning-ru-arxiv-word-pptx": "academic-llm-reasoning-ru-arxiv-word-pptx",
+    "academic-rag-lit-review-ru-arxiv-word-memory": "academic-rag-lit-review-ru-arxiv-word-memory",
+    "arxiv-federated-learning-ru-teamly-excel": "arxiv-federated-learning-ru-teamly-excel",
+    "arxiv-fetch-terminal-pipeline": "arxiv-fetch-terminal-pipeline",
+    "arxiv-latex-analysis-teamly-word": "arxiv-latex-analysis-teamly-word",
+    "arxiv-latex-reasoning-gsheet": "arxiv-latex-reasoning-gsheet",
+    "arxiv-latex-review-teamly-word": "arxiv-latex-review-teamly-word",
+    "arxiv-lit-review-gsheet": "arxiv-lit-review-gsheet",
+    "arxiv-method-benchmark-tracker": "arxiv-method-benchmark-tracker",
+    "arxiv-reading-plan-excel-gcal-email": "arxiv-reading-plan-excel-gcal-email",
+    "arxiv-research-landscape-report": "arxiv-research-landscape-report",
+    "arxiv-research-pipeline-teamly-excel": "arxiv-research-pipeline-teamly-excel",
+    "arxiv-research-report": "arxiv-research-report",
+    "arxiv-research-tracker-teamly": "arxiv-research-tracker-teamly",
+    "arxiv-research-workflow-pipeline": "arxiv-research-workflow-pipeline",
+    "arxiv-rlhf-conference-prep-ru-pptx-gcal-email": "arxiv-rlhf-conference-prep-ru-pptx-gcal-email",
+    "arxiv-survey-presentation": "arxiv-survey-presentation",
+    "arxiv-team-reading-forms-gcal": "arxiv-team-reading-forms-gcal",
+    "budget-variance-analysis-quarterly": "budget-variance-analysis-quarterly",
+    "canvas-announcement-summary": "canvas-announcement-summary",
+    "canvas-assessment-quality-audit": "canvas-assessment-quality-audit",
+    "canvas-assignment-calendar": "canvas-assignment-calendar",
+    "canvas-assignment-deadline-gcal": "canvas-assignment-deadline-gcal",
+    "canvas-assignment-deadline-word-gcal": "canvas-assignment-deadline-word-gcal",
+    "canvas-assignment-effectiveness-ppt-teamly-email": "canvas-assignment-effectiveness-ppt-teamly-email",
+    "canvas-assignment-feedback-forms-word": "canvas-assignment-feedback-forms-word",
+    "canvas-assignment-stats": "canvas-assignment-stats",
+    "canvas-assignment-word-teamly": "canvas-assignment-word-teamly",
+    "canvas-assignment-workload-excel": "canvas-assignment-workload-excel",
+    "canvas-at-risk-intervention": "canvas-at-risk-intervention",
+    "canvas-course-comparison": "canvas-course-comparison",
+    "canvas-course-comparison-excel": "canvas-course-comparison-excel",
+    "canvas-course-comparison-word": "canvas-course-comparison-word",
+    "canvas-course-feedback": "canvas-course-feedback",
+    "canvas-course-teamly-wiki": "canvas-course-teamly-wiki",
+    "canvas-curriculum-audit": "canvas-curriculum-audit",
+    "canvas-enrollment-forecast-excel-forms-email": "canvas-enrollment-forecast-excel-forms-email",
+    "canvas-enrollment-overview": "canvas-enrollment-overview",
+    "canvas-enrollment-overview-excel-email": "canvas-enrollment-overview-excel-email",
+    "canvas-enrollment-overview-gsheet-ppt": "canvas-enrollment-overview-gsheet-ppt",
+    "canvas-enrollment-ppt-gsheet": "canvas-enrollment-ppt-gsheet",
+    "canvas-enrollment-teamly": "canvas-enrollment-teamly",
+    "canvas-exam-calendar-report": "canvas-exam-calendar-report",
+    "canvas-exam-prep-scheduler": "canvas-exam-prep-scheduler",
+    "canvas-faculty-workload-review": "canvas-faculty-workload-review",
+    "canvas-grade-distribution-forms": "canvas-grade-distribution-forms",
+    "canvas-grade-distribution-word": "canvas-grade-distribution-word",
+    "canvas-grade-equity-excel-word-gcal": "canvas-grade-equity-excel-word-gcal",
+    "canvas-grade-report-ppt-email": "canvas-grade-report-ppt-email",
+    "canvas-grade-summary": "canvas-grade-summary",
+    "canvas-grades-gsheet-pdf-email": "canvas-grades-gsheet-pdf-email",
+    "canvas-late-submission-gcal": "canvas-late-submission-gcal",
+    "canvas-late-submission-word-gcal": "canvas-late-submission-word-gcal",
+    "canvas-learning-analytics": "canvas-learning-analytics",
+    "canvas-pdf-grade-gsheet": "canvas-pdf-grade-gsheet",
+    "canvas-quiz-analysis-email": "canvas-quiz-analysis-email",
+    "canvas-quiz-analysis-gsheet-email": "canvas-quiz-analysis-gsheet-email",
+    "canvas-quiz-analysis-ppt": "canvas-quiz-analysis-ppt",
+    "canvas-quiz-item-analysis-word-gcal-email": "canvas-quiz-item-analysis-word-gcal-email",
+    "canvas-quiz-performance-excel": "canvas-quiz-performance-excel",
+    "canvas-quiz-performance-gcal-forms": "canvas-quiz-performance-gcal-forms",
+    "canvas-quiz-report": "canvas-quiz-report",
+    "canvas-risk-intervention-excel-word-gcal-email": "canvas-risk-intervention-excel-word-gcal-email",
+    "canvas-scholarly-curriculum-excel-teamly": "canvas-scholarly-curriculum-excel-teamly",
+    "canvas-scholarly-curriculum-review": "canvas-scholarly-curriculum-review",
+    "canvas-semester-grade-digest": "canvas-semester-grade-digest",
+    "canvas-semester-summary-ppt": "canvas-semester-summary-ppt",
+    "canvas-sf-skills-gap-excel-word-email": "canvas-sf-skills-gap-excel-word-email",
+    "canvas-submission-stats": "canvas-submission-stats",
+    "canvas-submission-timeline-gcal": "canvas-submission-timeline-gcal",
+    "canvas-ta-workload-excel-email": "canvas-ta-workload-excel-email",
+    "ch-ticket-sla-compliance": "ch-ticket-sla-compliance",
+    "clickhouse-department-budget-analysis": "clickhouse-department-budget-analysis",
+    "clickhouse-hr-performance-review-forms-email": "clickhouse-hr-performance-review-forms-email",
+    "clickhouse-hr-rating-distribution": "clickhouse-hr-rating-distribution",
+    "clickhouse-hr-salary-benchmark-forms-excel-email": "clickhouse-hr-salary-benchmark-forms-excel-email",
+    "clickhouse-sales-territory-realign-ppt-gsheet-email": "clickhouse-sales-territory-realign-ppt-gsheet-email",
+    "clickhouse-support-coaching-plan-excel-teamly-gcal": "clickhouse-support-coaching-plan-excel-teamly-gcal",
+    "clickhouse-workforce-compensation-sheet": "clickhouse-workforce-compensation-sheet",
+    "course-enrollment-analytics-dashboard": "course-enrollment-analytics-dashboard",
+    "customer-satisfaction-analytics-framework": "customer-satisfaction-analytics-framework",
+    "ecommerce-market-benchmark": "ecommerce-market-benchmark",
+    "event-catering-logistics-optimization": "event-catering-logistics-optimization",
+    "fetch-arxiv-citation-network-excel-teamly": "fetch-arxiv-citation-network-excel-teamly",
+    "fetch-arxiv-conference-schedule-gcal-teamly": "fetch-arxiv-conference-schedule-gcal-teamly",
+    "fetch-arxiv-lit-review-word-gsheet": "fetch-arxiv-lit-review-word-gsheet",
+    "fetch-arxiv-survey-word-teamly-email": "fetch-arxiv-survey-word-teamly-email",
+    "fetch-canvas-assignment-workload-excel-gcal": "fetch-canvas-assignment-workload-excel-gcal",
+    "fetch-canvas-performance-excel-word-email": "fetch-canvas-performance-excel-word-email",
+    "fetch-canvas-sf-training-excel-email": "fetch-canvas-sf-training-excel-email",
+    "fetch-canvas-syllabus-benchmark-excel-ppt": "fetch-canvas-syllabus-benchmark-excel-ppt",
+    "fetch-email-gcal-scheduler-excel-word": "fetch-email-gcal-scheduler-excel-word",
+    "fetch-insales-inventory-forecast-excel-gcal-email": "fetch-insales-inventory-forecast-excel-gcal-email",
+    "fetch-insales-market-analysis-excel-ppt-email": "fetch-insales-market-analysis-excel-ppt-email",
+    "fetch-insales-shipping-audit-excel-word": "fetch-insales-shipping-audit-excel-word",
+    "fetch-insales-supplier-restock-excel-word-gcal": "fetch-insales-supplier-restock-excel-word-gcal",
+    "fetch-insales-yf-financial-excel-word-email": "fetch-insales-yf-financial-excel-word-email",
+    "fetch-kulinar-catering-budget-excel-gcal-word": "fetch-kulinar-catering-budget-excel-gcal-word",
+    "fetch-kulinar-catering-cost-excel-word": "fetch-kulinar-catering-cost-excel-word",
+    "fetch-kulinar-catering-excel-gcal-email": "fetch-kulinar-catering-excel-gcal-email",
+    "fetch-kulinar-wellness-teamly-email": "fetch-kulinar-wellness-teamly-email",
+    "fetch-moex-dividend-strategy-gsheet-email": "fetch-moex-dividend-strategy-gsheet-email",
+    "fetch-moex-macro-portfolio-excel-gcal-email": "fetch-moex-macro-portfolio-excel-gcal-email",
+    "fetch-moex-market-sentiment-excel-teamly": "fetch-moex-market-sentiment-excel-teamly",
+    "fetch-moex-portfolio-health-excel-gcal-email": "fetch-moex-portfolio-health-excel-gcal-email",
+    "fetch-sf-canvas-resource-excel-gcal": "fetch-sf-canvas-resource-excel-gcal",
+    "fetch-sf-hr-benchmark-excel-word": "fetch-sf-hr-benchmark-excel-word",
+    "fetch-sf-hr-training-teamly-gcal-excel": "fetch-sf-hr-training-teamly-gcal-excel",
+    "fetch-sf-hr-turnover-risk-excel-teamly": "fetch-sf-hr-turnover-risk-excel-teamly",
+    "fetch-sf-hr-worklife-excel-word-gcal": "fetch-sf-hr-worklife-excel-word-gcal",
+    "fetch-sf-kpi-dashboard-excel-word-email": "fetch-sf-kpi-dashboard-excel-word-email",
+    "fetch-sf-sales-competitor-excel-teamly": "fetch-sf-sales-competitor-excel-teamly",
+    "fetch-sf-sales-forecast-excel-word-email": "fetch-sf-sales-forecast-excel-word-email",
+    "fetch-sf-sales-forecast-ppt-gcal": "fetch-sf-sales-forecast-ppt-gcal",
+    "fetch-sf-sales-territory-ppt-email-gcal": "fetch-sf-sales-territory-ppt-email-gcal",
+    "fetch-sf-support-survey-forms-gcal-excel": "fetch-sf-support-survey-forms-gcal-excel",
+    "fetch-teamly-monitoring": "fetch-teamly-monitoring",
+    "fetch-terminal-data-pipeline": "fetch-terminal-data-pipeline",
+    "financial-audit-cross-system-reconciliation": "financial-audit-cross-system-reconciliation",
+    "forms-canvas-peer-review": "forms-canvas-peer-review",
+    "forms-clickhouse-feedback": "forms-clickhouse-feedback",
+    "gcal-canvas-office-hours": "gcal-canvas-office-hours",
+    "gcal-clickhouse-deadline-tracker": "gcal-clickhouse-deadline-tracker",
+    "gsheet-insales-inventory": "gsheet-insales-inventory",
+    "gsheet-pdf-financial-report": "gsheet-pdf-financial-report",
+    "hr-department-review": "hr-department-review",
+    "insales-bestsellers-word-email": "insales-bestsellers-word-email",
+    "insales-category-performance-ppt": "insales-category-performance-ppt",
+    "insales-category-revenue": "insales-category-revenue",
+    "insales-competitor-pw-pricing-excel-gcal": "insales-competitor-pw-pricing-excel-gcal",
+    "insales-coupon-analysis": "insales-coupon-analysis",
+    "insales-coupon-campaign-gcal-gform": "insales-coupon-campaign-gcal-gform",
+    "insales-coupon-effectiveness-word": "insales-coupon-effectiveness-word",
+    "insales-coupon-marketing-roi": "insales-coupon-marketing-roi",
+    "insales-coupon-performance-notion-ppt": "insales-coupon-performance-notion-ppt",
+    "insales-customer-gform-excel-notion": "insales-customer-gform-excel-notion",
+    "insales-customer-lifetime-excel-notion-email": "insales-customer-lifetime-excel-notion-email",
+    "insales-customer-loyalty-tier-excel-email": "insales-customer-loyalty-tier-excel-email",
+    "insales-customer-loyalty-word-gsheet": "insales-customer-loyalty-word-gsheet",
+    "insales-customer-retention-analysis": "insales-customer-retention-analysis",
+    "insales-customer-retention-email": "insales-customer-retention-email",
+    "insales-customer-spending-report": "insales-customer-spending-report",
+    "insales-fetch-supply-chain-excel-word-gcal": "insales-fetch-supply-chain-excel-word-gcal",
+    "insales-inventory-alert-gcal": "insales-inventory-alert-gcal",
+    "insales-inventory-gold-repricing": "insales-inventory-gold-repricing",
+    "insales-inventory-reorder-forecast": "insales-inventory-reorder-forecast",
+    "insales-inventory-report-pdf-gcal": "insales-inventory-report-pdf-gcal",
+    "insales-kulinar-meal-kit-excel-word-email": "insales-kulinar-meal-kit-excel-word-email",
+    "insales-low-stock-reorder-gcal-email": "insales-low-stock-reorder-gcal-email",
+    "insales-order-analysis-gcal": "insales-order-analysis-gcal",
+    "insales-order-fulfillment-tracker": "insales-order-fulfillment-tracker",
+    "insales-order-monthly-ppt-gcal": "insales-order-monthly-ppt-gcal",
+    "insales-order-refund-analysis": "insales-order-refund-analysis",
+    "insales-order-status-gcal-word": "insales-order-status-gcal-word",
+    "insales-order-status-report": "insales-order-status-report",
+    "insales-payment-method-report": "insales-payment-method-report",
+    "insales-price-competitor-audit": "insales-price-competitor-audit",
+    "insales-product-bundle-excel-ppt-gcal": "insales-product-bundle-excel-ppt-gcal",
+    "insales-product-catalog-word": "insales-product-catalog-word",
+    "insales-product-inventory-report": "insales-product-inventory-report",
+    "insales-product-launch-dashboard": "insales-product-launch-dashboard",
+    "insales-product-pricing-excel-gform": "insales-product-pricing-excel-gform",
+    "insales-product-review-analysis-gform-gcal": "insales-product-review-analysis-gform-gcal",
+    "insales-product-review-excel-notion": "insales-product-review-excel-notion",
+    "insales-product-review-gform": "insales-product-review-gform",
+    "insales-product-review-ppt-email-gcal": "insales-product-review-ppt-email-gcal",
+    "insales-product-sales-ranking": "insales-product-sales-ranking",
+    "insales-refund-analysis-notion": "insales-refund-analysis-notion",
+    "insales-refund-root-cause-excel-word-email": "insales-refund-root-cause-excel-word-email",
+    "insales-review-analysis-word-gform": "insales-review-analysis-word-gform",
+    "insales-review-competitor-study": "insales-review-competitor-study",
+    "insales-review-sentiment-gsheet": "insales-review-sentiment-gsheet",
+    "insales-review-summary": "insales-review-summary",
+    "insales-sales-category-excel-email": "insales-sales-category-excel-email",
+    "insales-sales-tax-summary": "insales-sales-tax-summary",
+    "insales-sf-support-quality-review": "insales-sf-support-quality-review",
+    "insales-shipping-analysis": "insales-shipping-analysis",
+    "insales-shipping-performance-gsheet-word-email": "insales-shipping-performance-gsheet-word-email",
+    "insales-shipping-rate-analysis": "insales-shipping-rate-analysis",
+    "insales-shipping-tax-excel-word": "insales-shipping-tax-excel-word",
+    "insales-shipping-zone-gsheet": "insales-shipping-zone-gsheet",
+    "insales-shipping-zone-ppt": "insales-shipping-zone-ppt",
+    "insales-tax-compliance-excel-gcal-gform": "insales-tax-compliance-excel-gcal-gform",
+    "insales-tax-compliance-review": "insales-tax-compliance-review",
+    "insales-yf-commodity-pricing-impact": "insales-yf-commodity-pricing-impact",
+    "insales-yf-pricing-strategy-excel-ppt-email": "insales-yf-pricing-strategy-excel-ppt-email",
+    "inventory-supply-chain-optimization": "inventory-supply-chain-optimization",
+    "kulinar-catering-forms-teamly-excel": "kulinar-catering-forms-teamly-excel",
+    "kulinar-ecommerce-bundle": "kulinar-ecommerce-bundle",
+    "kulinar-event-menu-ppt": "kulinar-event-menu-ppt",
+    "kulinar-event-registration-forms-gcal-teamly-email": "kulinar-event-registration-forms-gcal-teamly-email",
+    "kulinar-fetch-wellness-excel-word-gcal": "kulinar-fetch-wellness-excel-word-gcal",
+    "kulinar-grocery-budget-planner": "kulinar-grocery-budget-planner",
+    "kulinar-meal-plan-calendar": "kulinar-meal-plan-calendar",
+    "kulinar-meal-plan-gcal": "kulinar-meal-plan-gcal",
+    "kulinar-nutrition-excel-email": "kulinar-nutrition-excel-email",
+    "kulinar-nutrition-ppt": "kulinar-nutrition-ppt",
+    "kulinar-price-cost-excel-gsheet": "kulinar-price-cost-excel-gsheet",
+    "kulinar-survey-analysis": "kulinar-survey-analysis",
+    "kulinar-teamly-recipe-kb": "kulinar-teamly-recipe-kb",
+    "kulinar-terminal-menu-generator": "kulinar-terminal-menu-generator",
+    "kulinar-wellness-excel-gcal-email": "kulinar-wellness-excel-gcal-email",
+    "kulinar-wellness-tracker": "kulinar-wellness-tracker",
+    "kulinar-workshop-materials": "kulinar-workshop-materials",
+    "memory-multi-source-research": "memory-multi-source-research",
+    "moex-dividend-analysis-pdf-email": "moex-dividend-analysis-pdf-email",
+    "moex-dividend-tracker-gcal": "moex-dividend-tracker-gcal",
+    "moex-dividend-tracker-gsheet": "moex-dividend-tracker-gsheet",
+    "moex-earnings-calendar-report": "moex-earnings-calendar-report",
+    "moex-earnings-report-word-teamly": "moex-earnings-report-word-teamly",
+    "moex-financial-health-excel-teamly": "moex-financial-health-excel-teamly",
+    "moex-financial-health-gsheet": "moex-financial-health-gsheet",
+    "moex-financial-statements-overview": "moex-financial-statements-overview",
+    "moex-gold-equity-compare": "moex-gold-equity-compare",
+    "moex-macro-investment-report": "moex-macro-investment-report",
+    "moex-market-cap-ranking": "moex-market-cap-ranking",
+    "moex-market-news-teamly": "moex-market-news-teamly",
+    "moex-market-overview-pdf": "moex-market-overview-pdf",
+    "moex-market-summary-teamly": "moex-market-summary-teamly",
+    "moex-options-expiry-monitor": "moex-options-expiry-monitor",
+    "moex-peer-benchmark-analysis": "moex-peer-benchmark-analysis",
+    "moex-peer-comparison-excel-ppt-email": "moex-peer-comparison-excel-ppt-email",
+    "moex-portfolio-allocation-excel-gcal": "moex-portfolio-allocation-excel-gcal",
+    "moex-portfolio-analysis-excel-word-email": "moex-portfolio-analysis-excel-word-email",
+    "moex-portfolio-gsheet-pdf-gcal-email": "moex-portfolio-gsheet-pdf-gcal-email",
+    "moex-portfolio-gsheet-tracker": "moex-portfolio-gsheet-tracker",
+    "moex-portfolio-ppt-gcal": "moex-portfolio-ppt-gcal",
+    "moex-portfolio-risk-excel": "moex-portfolio-risk-excel",
+    "moex-portfolio-stress-test": "moex-portfolio-stress-test",
+    "moex-portfolio-stress-test-excel-word-gcal": "moex-portfolio-stress-test-excel-word-gcal",
+    "moex-price-history-report": "moex-price-history-report",
+    "moex-sector-analysis-ppt-email": "moex-sector-analysis-ppt-email",
+    "moex-sector-analysis-word": "moex-sector-analysis-word",
+    "moex-sector-comparison": "moex-sector-comparison",
+    "moex-sector-comparison-forms-excel-email": "moex-sector-comparison-forms-excel-email",
+    "moex-sector-comparison-pdf": "moex-sector-comparison-pdf",
+    "moex-sector-outlook-report": "moex-sector-outlook-report",
+    "moex-sector-rotation-dashboard": "moex-sector-rotation-dashboard",
+    "moex-sector-rotation-excel-teamly-email": "moex-sector-rotation-excel-teamly-email",
+    "moex-sector-scholarly-excel-word": "moex-sector-scholarly-excel-word",
+    "moex-sf-market-sales-excel-ppt-gcal": "moex-sf-market-sales-excel-ppt-gcal",
+    "moex-stock-comparison-excel-gcal": "moex-stock-comparison-excel-gcal",
+    "moex-stock-comparison-word": "moex-stock-comparison-word",
+    "moex-stock-comparison-word-gcal": "moex-stock-comparison-word-gcal",
+    "moex-stock-overview": "moex-stock-overview",
+    "moex-stock-performance-email": "moex-stock-performance-email",
+    "moex-stock-volatility-terminal": "moex-stock-volatility-terminal",
+    "playwright-arxiv-review-criteria-word-gsheet": "playwright-arxiv-review-criteria-word-gsheet",
+    "playwright-canvas-curriculum-word-teamly": "playwright-canvas-curriculum-word-teamly",
+    "playwright-clickhouse-competitor-analysis-teamly-excel": "playwright-clickhouse-competitor-analysis-teamly-excel",
+    "playwright-insales-competitor-pricing-excel-gcal": "playwright-insales-competitor-pricing-excel-gcal",
+    "playwright-insales-market-trends-gsheet-word-email": "playwright-insales-market-trends-gsheet-word-email",
+    "playwright-insales-review-sentiment-excel-email": "playwright-insales-review-sentiment-excel-email",
+    "playwright-kulinar-nutrition-gsheet-email": "playwright-kulinar-nutrition-gsheet-email",
+    "playwright-moex-earnings-report-word-email-gcal": "playwright-moex-earnings-report-word-email-gcal",
+    "playwright-moex-market-dashboard-gsheet-word": "playwright-moex-market-dashboard-gsheet-word",
+    "playwright-sf-hr-benefits-survey-forms-excel": "playwright-sf-hr-benefits-survey-forms-excel",
+    "portfolio-diversification-analysis-engine": "portfolio-diversification-analysis-engine",
+    "ppt-canvas-course-summary": "ppt-canvas-course-summary",
+    "ppt-clickhouse-executive": "ppt-clickhouse-executive",
+    "ppt-insales-sales-review": "ppt-insales-sales-review",
+    "pw-canvas-enrollment-analysis-gsheet-word": "pw-canvas-enrollment-analysis-gsheet-word",
+    "pw-canvas-grading-audit-excel-word-email": "pw-canvas-grading-audit-excel-word-email",
+    "pw-canvas-quiz-benchmark-excel-teamly": "pw-canvas-quiz-benchmark-excel-teamly",
+    "pw-insales-coupon-effectiveness-gsheet-email": "pw-insales-coupon-effectiveness-gsheet-email",
+    "pw-insales-customer-segment-gsheet-email": "pw-insales-customer-segment-gsheet-email",
+    "pw-insales-price-optimization-excel-word": "pw-insales-price-optimization-excel-word",
+    "pw-insales-review-analysis-excel-notion": "pw-insales-review-analysis-excel-notion",
+    "pw-kulinar-diet-planner-excel-gcal": "pw-kulinar-diet-planner-excel-gcal",
+    "pw-kulinar-event-survey-forms-excel": "pw-kulinar-event-survey-forms-excel",
+    "pw-moex-risk-assessment-excel-ppt": "pw-moex-risk-assessment-excel-ppt",
+    "pw-moex-sector-analysis-excel-word": "pw-moex-sector-analysis-excel-word",
+    "pw-sf-benchmark-excel-word-email": "pw-sf-benchmark-excel-word-email",
+    "pw-sf-hr-dept-efficiency-excel-gcal": "pw-sf-hr-dept-efficiency-excel-gcal",
+    "pw-sf-hr-salary-benchmark-excel-email": "pw-sf-hr-salary-benchmark-excel-email",
+    "pw-sf-hr-skills-gap-excel-word": "pw-sf-hr-skills-gap-excel-word",
+    "pw-sf-insales-reconciliation-excel-word": "pw-sf-insales-reconciliation-excel-word",
+    "pw-sf-support-escalation-excel-email-gcal": "pw-sf-support-escalation-excel-email-gcal",
+    "pw-sf-support-sla-benchmark-excel-gcal": "pw-sf-support-sla-benchmark-excel-gcal",
+    "pw-teamly-forms-survey-excel-word": "pw-teamly-forms-survey-excel-word",
+    "pw-yf-insales-ecommerce-index-excel-notion": "pw-yf-insales-ecommerce-index-excel-notion",
+    "q4-sales-reconciliation": "q4-sales-reconciliation",
+    "quarterly-sales-restock-review": "quarterly-sales-restock-review",
+    "research-lab-publication-pipeline": "research-lab-publication-pipeline",
+    "rzd-budget-excel-forms-email": "rzd-budget-excel-forms-email",
+    "rzd-canvas-fieldtrip-novgorod-gcal-word-email": "rzd-canvas-fieldtrip-novgorod-gcal-word-email",
+    "rzd-clickhouse-sales-trip-excel-word-email": "rzd-clickhouse-sales-trip-excel-word-email",
+    "rzd-conference-travel-novgorod-excel-gcal-email": "rzd-conference-travel-novgorod-excel-gcal-email",
+    "rzd-hr1c-training-trip-kazan-excel-email-gcal": "rzd-hr1c-training-trip-kazan-excel-email-gcal",
+    "rzd-hr1c-training-trip-kazan-strict-excel-email-gcal": "rzd-hr1c-training-trip-kazan-excel-email-gcal",
+    "rzd-insales-elektrosnab-supplier-visit-spb-kzn-excel-email-gcal": "rzd-insales-elektrosnab-supplier-visit-spb-kzn-excel-email-gcal",
+    "rzd-insales-technoport-roadshow-spb-ekb-excel-teamly-email": "rzd-insales-technoport-roadshow-spb-ekb-excel-teamly-email",
+    "rzd-kulinar-team-trip-spb-catering-excel-gcal": "rzd-kulinar-team-trip-spb-catering-excel-gcal",
+    "rzd-moex-roadshow-excel-ppt-email": "rzd-moex-roadshow-excel-ppt-email",
+    "rzd-msk-spb-team-trip-gcal-word": "rzd-msk-spb-team-trip-gcal-word",
+    "rzd-msk-spb-trip-notion-gcal-word": "rzd-msk-spb-trip-notion-gcal-word",
+    "rzd-route-analysis-excel-word-email": "rzd-route-analysis-excel-word-email",
+    "rzd-sber-gazp-investor-roadshow-spb-nvg-excel-ppt-email": "rzd-sber-gazp-investor-roadshow-spb-nvg-excel-ppt-email",
+    "rzd-team-novgorod-conference-excel-gcal-email-teamly": "rzd-team-novgorod-conference-excel-gcal-email-teamly",
+    "rzd-team-retreat-teamly-word-gcal": "rzd-team-retreat-teamly-word-gcal",
+    "sales-target-reconciliation": "sales-target-reconciliation",
+    "sales-territory-performance-audit": "sales-territory-performance-audit",
+    "scholarly-arxiv-cross-reference": "scholarly-arxiv-cross-reference",
+    "scholarly-arxiv-ppt-gsheet": "scholarly-arxiv-ppt-gsheet",
+    "scholarly-arxiv-survey-word-teamly-gcal": "scholarly-arxiv-survey-word-teamly-gcal",
+    "scholarly-fetch-gsheet-citation": "scholarly-fetch-gsheet-citation",
+    "scholarly-grant-proposal-prep": "scholarly-grant-proposal-prep",
+    "scholarly-literature-review-gcal-word-email": "scholarly-literature-review-gcal-word-email",
+    "scholarly-nlp-survey-word": "scholarly-nlp-survey-word",
+    "scholarly-reading-group-gcal-gsheet-word": "scholarly-reading-group-gcal-gsheet-word",
+    "sf-canvas-skills-gap-analysis": "sf-canvas-skills-gap-analysis",
+    "sf-canvas-training-impact-excel-ppt": "sf-canvas-training-impact-excel-ppt",
+    "sf-customer-health-dashboard": "sf-customer-health-dashboard",
+    "sf-deal-pipeline-review": "sf-deal-pipeline-review",
+    "sf-department-budget-ppt": "sf-department-budget-ppt",
+    "sf-hr-attrition-forecast-excel-word-gcal": "sf-hr-attrition-forecast-excel-word-gcal",
+    "sf-hr-attrition-word-email": "sf-hr-attrition-word-email",
+    "sf-hr-compensation-equity-excel-word-forms": "sf-hr-compensation-equity-excel-word-forms",
+    "sf-hr-compensation-pdf-teamly": "sf-hr-compensation-pdf-teamly",
+    "sf-hr-department-budget": "sf-hr-department-budget",
+    "sf-hr-dept-budget-ppt-email": "sf-hr-dept-budget-ppt-email",
+    "sf-hr-education-skills-forms-excel": "sf-hr-education-skills-forms-excel",
+    "sf-hr-education-teamly": "sf-hr-education-teamly",
+    "sf-hr-experience-distribution": "sf-hr-experience-distribution",
+    "sf-hr-experience-teamly": "sf-hr-experience-teamly",
+    "sf-hr-job-satisfaction-forms-excel": "sf-hr-job-satisfaction-forms-excel",
+    "sf-hr-manager-report": "sf-hr-manager-report",
+    "sf-hr-mentorship-excel-gcal-email": "sf-hr-mentorship-excel-gcal-email",
+    "sf-hr-performance-excel-gcal-email": "sf-hr-performance-excel-gcal-email",
+    "sf-hr-performance-ppt": "sf-hr-performance-ppt",
+    "sf-hr-promotion-review": "sf-hr-promotion-review",
+    "sf-hr-salary-growth": "sf-hr-salary-growth",
+    "sf-hr-salary-overview": "sf-hr-salary-overview",
+    "sf-hr-salary-review-gcal": "sf-hr-salary-review-gcal",
+    "sf-hr-satisfaction-analysis": "sf-hr-satisfaction-analysis",
+    "sf-hr-satisfaction-excel-gcal": "sf-hr-satisfaction-excel-gcal",
+    "sf-hr-satisfaction-forms-excel-gcal": "sf-hr-satisfaction-forms-excel-gcal",
+    "sf-hr-talent-review-excel-word-gcal-email": "sf-hr-talent-review-excel-word-gcal-email",
+    "sf-hr-worklife-teamly-excel": "sf-hr-worklife-teamly-excel",
+    "sf-insales-order-reconciliation-excel-word-email": "sf-insales-order-reconciliation-excel-word-email",
+    "sf-quality-assurance-survey": "sf-quality-assurance-survey",
+    "sf-regional-sales-forecast": "sf-regional-sales-forecast",
+    "sf-salary-market-benchmark": "sf-salary-market-benchmark",
+    "sf-sales-brand-performance": "sf-sales-brand-performance",
+    "sf-sales-customer-loyalty": "sf-sales-customer-loyalty",
+    "sf-sales-customer-segment-excel-ppt-forms": "sf-sales-customer-segment-excel-ppt-forms",
+    "sf-sales-customer-segment-gsheet-word": "sf-sales-customer-segment-gsheet-word",
+    "sf-sales-discount-analysis": "sf-sales-discount-analysis",
+    "sf-sales-forecast-teamly": "sf-sales-forecast-teamly",
+    "sf-sales-monthly-trends": "sf-sales-monthly-trends",
+    "sf-sales-order-status": "sf-sales-order-status",
+    "sf-sales-product-category": "sf-sales-product-category",
+    "sf-sales-product-ranking-gsheet": "sf-sales-product-ranking-gsheet",
+    "sf-sales-product-ranking-ppt": "sf-sales-product-ranking-ppt",
+    "sf-sales-quarterly-review-gcal": "sf-sales-quarterly-review-gcal",
+    "sf-sales-region-analysis-gsheet-email": "sf-sales-region-analysis-gsheet-email",
+    "sf-sales-region-forecast-gcal-excel": "sf-sales-region-forecast-gcal-excel",
+    "sf-sales-region-pdf-gsheet": "sf-sales-region-pdf-gsheet",
+    "sf-sales-regional-analysis-ppt-gcal-email": "sf-sales-regional-analysis-ppt-gcal-email",
+    "sf-sales-regional-summary": "sf-sales-regional-summary",
+    "sf-sales-segment-analysis": "sf-sales-segment-analysis",
+    "sf-sales-segment-ppt-forms": "sf-sales-segment-ppt-forms",
+    "sf-sales-segment-word": "sf-sales-segment-word",
+    "sf-sales-shipping-word": "sf-sales-shipping-word",
+    "sf-sales-trend-word-pdf": "sf-sales-trend-word-pdf",
+    "sf-sla-breach-audit": "sf-sla-breach-audit",
+    "sf-support-agent-performance": "sf-support-agent-performance",
+    "sf-support-agent-review": "sf-support-agent-review",
+    "sf-support-industry-fetch-excel-word": "sf-support-industry-fetch-excel-word",
+    "sf-support-metrics-pdf-email": "sf-support-metrics-pdf-email",
+    "sf-support-priority-gcal-excel": "sf-support-priority-gcal-excel",
+    "sf-support-priority-review": "sf-support-priority-review",
+    "sf-support-priority-review-word": "sf-support-priority-review-word",
+    "sf-support-resolution-analysis": "sf-support-resolution-analysis",
+    "sf-support-resolution-gsheet": "sf-support-resolution-gsheet",
+    "sf-support-resolution-word-gcal": "sf-support-resolution-word-gcal",
+    "sf-support-sla-coaching-word-gcal": "sf-support-sla-coaching-word-gcal",
+    "sf-teamly-project-tracker-excel-gcal-email": "sf-teamly-project-tracker-excel-gcal-email",
+    "sf-ticket-escalation-report": "sf-ticket-escalation-report",
+    "sf-ticket-resolution-teamly": "sf-ticket-resolution-teamly",
+    "sf-training-needs-assessment": "sf-training-needs-assessment",
+    "sf-workforce-diversity-review": "sf-workforce-diversity-review",
+    "supplier-contract-compliance-audit": "supplier-contract-compliance-audit",
+    "support-sla-audit-form": "support-sla-audit-form",
+    "teamly-canvas-student-tracker": "teamly-canvas-student-tracker",
+    "teamly-clickhouse-quarterly": "teamly-clickhouse-quarterly",
+    "teamly-fetch-competitor": "teamly-fetch-competitor",
+    "teamly-forms-gcal-onboarding": "teamly-forms-gcal-onboarding",
+    "teamly-team-survey-report": "teamly-team-survey-report",
+    "terminal-arxiv-canvas-gsheet-word-gcal": "terminal-arxiv-canvas-gsheet-word-gcal",
+    "terminal-arxiv-latex-excel-word-teamly": "terminal-arxiv-latex-excel-word-teamly",
+    "terminal-arxiv-latex-fetch-excel-teamly": "terminal-arxiv-latex-fetch-excel-teamly",
+    "terminal-arxiv-latex-pdf-gsheet-word": "terminal-arxiv-latex-pdf-gsheet-word",
+    "terminal-arxiv-moex-excel-word-teamly-email": "terminal-arxiv-moex-excel-word-teamly-email",
+    "terminal-arxiv-scholarly-teamly-word-excel": "terminal-arxiv-scholarly-teamly-word-excel",
+    "terminal-canvas-arxiv-word-excel-teamly": "terminal-canvas-arxiv-word-excel-teamly",
+    "terminal-canvas-excel-word-teamly-email": "terminal-canvas-excel-word-teamly-email",
+    "terminal-canvas-forms-gcal-excel-email": "terminal-canvas-forms-gcal-excel-email",
+    "terminal-canvas-gsheet-word-teamly-gcal": "terminal-canvas-gsheet-word-teamly-gcal",
+    "terminal-canvas-insales-excel-ppt-email": "terminal-canvas-insales-excel-ppt-email",
+    "terminal-canvas-kulinar-excel-word-gcal": "terminal-canvas-kulinar-excel-word-gcal",
+    "terminal-canvas-kulinar-gsheet-teamly-email": "terminal-canvas-kulinar-gsheet-teamly-email",
+    "terminal-canvas-pdf-excel-teamly-gcal": "terminal-canvas-pdf-excel-teamly-gcal",
+    "terminal-canvas-pdf-gsheet-email-word": "terminal-canvas-pdf-gsheet-email-word",
+    "terminal-canvas-scholarly-gsheet-word-email": "terminal-canvas-scholarly-gsheet-word-email",
+    "terminal-canvas-scholarly-pdf-excel-word": "terminal-canvas-scholarly-pdf-excel-word",
+    "terminal-canvas-sf-excel-ppt-gcal": "terminal-canvas-sf-excel-ppt-gcal",
+    "terminal-canvas-teamly-study-gcal-excel": "terminal-canvas-teamly-study-gcal-excel",
+    "terminal-clickhouse-fetch-excel-teamly-gcal": "terminal-clickhouse-fetch-excel-teamly-gcal",
+    "terminal-clickhouse-hr-diversity-forms-excel-teamly": "terminal-clickhouse-hr-diversity-forms-excel-teamly",
+    "terminal-clickhouse-moex-excel-ppt-gcal": "terminal-clickhouse-moex-excel-ppt-gcal",
+    "terminal-clickhouse-teamly-forms-excel-email": "terminal-clickhouse-teamly-forms-excel-email",
+    "terminal-fetch-sf-hr-gcal-excel-email": "terminal-fetch-sf-hr-gcal-excel-email",
+    "terminal-insales-excel-gsheet-gcal-email": "terminal-insales-excel-gsheet-gcal-email",
+    "terminal-insales-howtocook-gform-excel-notion": "terminal-insales-howtocook-gform-excel-notion",
+    "terminal-insales-pdf-excel-ppt-email": "terminal-insales-pdf-excel-ppt-email",
+    "terminal-insales-pdf-excel-word-gform": "terminal-insales-pdf-excel-word-gform",
+    "terminal-insales-pw-pricing-excel-word-gcal": "terminal-insales-pw-pricing-excel-word-gcal",
+    "terminal-insales-sf-notion-excel-email": "terminal-insales-sf-notion-excel-email",
+    "terminal-insales-sf-revenue-reconcile-excel-ppt": "terminal-insales-sf-revenue-reconcile-excel-ppt",
+    "terminal-insales-yf-commodity-gsheet-word": "terminal-insales-yf-commodity-gsheet-word",
+    "terminal-insales-yf-ppt-notion-email": "terminal-insales-yf-ppt-notion-email",
+    "terminal-kulinar-forms-excel-teamly-email": "terminal-kulinar-forms-excel-teamly-email",
+    "terminal-kulinar-pdf-excel-word-gcal": "terminal-kulinar-pdf-excel-word-gcal",
+    "terminal-kulinar-pw-nutrition-gsheet-word": "terminal-kulinar-pw-nutrition-gsheet-word",
+    "terminal-kulinar-scholarly-excel-word-forms": "terminal-kulinar-scholarly-excel-word-forms",
+    "terminal-moex-canvas-excel-gcal-email": "terminal-moex-canvas-excel-gcal-email",
+    "terminal-moex-clickhouse-market-correlation-ppt-email": "terminal-moex-clickhouse-market-correlation-ppt-email",
+    "terminal-moex-excel-word-forms-email": "terminal-moex-excel-word-forms-email",
+    "terminal-moex-fetch-gsheet-excel-teamly": "terminal-moex-fetch-gsheet-excel-teamly",
+    "terminal-moex-kulinar-excel-word-gcal": "terminal-moex-kulinar-excel-word-gcal",
+    "terminal-moex-scholarly-excel-word-email": "terminal-moex-scholarly-excel-word-email",
+    "terminal-moex-sf-gsheet-word-gcal": "terminal-moex-sf-gsheet-word-gcal",
+    "terminal-pw-kulinar-excel-word-gcal": "terminal-pw-kulinar-excel-word-gcal",
+    "terminal-sf-arxiv-excel-word-teamly": "terminal-sf-arxiv-excel-word-teamly",
+    "terminal-sf-canvas-word-forms-email": "terminal-sf-canvas-word-forms-email",
+    "terminal-sf-fetch-support-ppt-email": "terminal-sf-fetch-support-ppt-email",
+    "terminal-sf-hr-excel-word-gcal-email": "terminal-sf-hr-excel-word-gcal-email",
+    "terminal-sf-insales-order-audit-excel-word": "terminal-sf-insales-order-audit-excel-word",
+    "terminal-sf-insales-support-email-gcal-excel": "terminal-sf-insales-support-email-gcal-excel",
+    "terminal-sf-insales-support-gsheet-word-email": "terminal-sf-insales-support-gsheet-word-email",
+    "terminal-sf-insales-yf-excel-ppt": "terminal-sf-insales-yf-excel-ppt",
+    "terminal-sf-sales-pdf-excel-ppt-email": "terminal-sf-sales-pdf-excel-ppt-email",
+    "terminal-sf-scholarly-excel-ppt-gcal": "terminal-sf-scholarly-excel-ppt-gcal",
+    "terminal-yf-insales-excel-word-notion": "terminal-yf-insales-excel-word-notion",
+    "yf-financial-metrics-notion-email": "yf-financial-metrics-notion-email",
+    "yf-gold-vs-stocks-ppt": "yf-gold-vs-stocks-ppt",
+    "yt-12306-tech-conference-travel-notion-excel": "yt-12306-tech-conference-travel-notion-excel",
+    "yt-canvas-tech-curriculum-excel-notion": "yt-canvas-tech-curriculum-excel-notion",
+    "yt-channel-comparison-gsheet-word": "yt-channel-comparison-gsheet-word",
+    "yt-engagement-analysis-gsheet-word": "yt-engagement-analysis-gsheet-word",
+    "yt-fireship-canvas-quiz-excel-gcal": "yt-fireship-canvas-quiz-excel-gcal",
+    "yt-fireship-gform-survey-excel-gcal": "yt-fireship-gform-survey-excel-gcal",
+    "yt-fireship-monthly-stats-excel-notion": "yt-fireship-monthly-stats-excel-notion",
+    "yt-fireship-ppt-gcal-email": "yt-fireship-ppt-gcal-email",
+    "yt-fireship-scholarly-excel-teamly": "yt-fireship-scholarly-excel-teamly",
+    "yt-fireship-scholarly-ppt-gsheet-email": "yt-fireship-scholarly-ppt-gsheet-email",
+    "yt-fireship-tech-report-excel-notion": "yt-fireship-tech-report-excel-notion",
+    "yt-fireship-terminal-excel-pdf": "yt-fireship-terminal-excel-pdf",
+    "yt-insales-product-excel-email": "yt-insales-product-excel-email",
+    "yt-ml-repos-github-notion-excel-email": "yt-ml-repos-github-notion-excel-email",
+    "yt-top-videos-excel-gcal": "yt-top-videos-excel-gcal",
+    "yt-train-conference-planning-notion-gcal-excel": "yt-train-conference-planning-notion-gcal-excel",
+    "yt-transcript-music-schedule-gcal-gsheet-word": "yt-transcript-music-schedule-gcal-gsheet-word",
+    "yt-transcript-word-gform": "yt-transcript-word-gform",
+    "yt-veritasium-arxiv-survey-word-gcal-email": "yt-veritasium-arxiv-survey-word-gcal-email",
+    "yt-veritasium-gcal-gform": "yt-veritasium-gcal-gform",
+    "yt-veritasium-kulinar-wellness-excel-gcal": "yt-veritasium-kulinar-wellness-excel-gcal",
+    "yt-veritasium-scholarly-notion-excel": "yt-veritasium-scholarly-notion-excel",
+    "yt-veritasium-science-quiz-word-gcal": "yt-veritasium-science-quiz-word-gcal"
+  },
+  "service_profiles": {
+    "academic-conf-volga-rus-kazan-forms-teamly-excel-word-email": [
+      "emails",
+      "excel",
+      "forms",
+      "teamly",
+      "word"
+    ],
+    "academic-llm-reasoning-ru-arxiv-word-pptx": [
+      "arxiv-latex",
+      "filesystem",
+      "pptx",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "academic-rag-lit-review-ru-arxiv-word-memory": [
+      "arxiv-latex",
+      "arxiv_local",
+      "filesystem",
+      "memory",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "arxiv-federated-learning-ru-teamly-excel": [
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "arxiv-fetch-terminal-pipeline": [
+      "arxiv_local",
+      "filesystem",
+      "memory",
+      "scholarly",
+      "terminal"
+    ],
+    "arxiv-latex-analysis-teamly-word": [
+      "arxiv-latex",
+      "arxiv_local",
+      "emails",
+      "filesystem",
+      "teamly",
+      "word"
+    ],
+    "arxiv-latex-reasoning-gsheet": [
+      "arxiv-latex",
+      "filesystem",
+      "google_sheet",
+      "word"
+    ],
+    "arxiv-latex-review-teamly-word": [
+      "arxiv-latex",
+      "arxiv_local",
+      "google_sheet",
+      "teamly",
+      "word"
+    ],
+    "arxiv-lit-review-gsheet": [
+      "arxiv-latex",
+      "arxiv_local",
+      "filesystem",
+      "google_sheet",
+      "memory",
+      "scholarly"
+    ],
+    "arxiv-method-benchmark-tracker": [
+      "arxiv-latex",
+      "arxiv_local",
+      "excel",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "arxiv-reading-plan-excel-gcal-email": [
+      "arxiv_local",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "arxiv-research-landscape-report": [
+      "arxiv_local",
+      "excel",
+      "fetch",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "arxiv-research-pipeline-teamly-excel": [
+      "arxiv-latex",
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "terminal"
+    ],
+    "arxiv-research-report": [
+      "arxiv-latex",
+      "arxiv_local",
+      "filesystem",
+      "pdf-tools",
+      "scholarly",
+      "word"
+    ],
+    "arxiv-research-tracker-teamly": [
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly"
+    ],
+    "arxiv-research-workflow-pipeline": [
+      "arxiv-latex",
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "arxiv-rlhf-conference-prep-ru-pptx-gcal-email": [
+      "arxiv-latex",
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "pptx",
+      "scholarly"
+    ],
+    "arxiv-survey-presentation": [
+      "arxiv-latex",
+      "arxiv_local",
+      "excel",
+      "playwright_with_chunk",
+      "pptx",
+      "terminal"
+    ],
+    "arxiv-team-reading-forms-gcal": [
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "scholarly"
+    ],
+    "budget-variance-analysis-quarterly": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pptx",
+      "terminal",
+      "word"
+    ],
+    "canvas-announcement-summary": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "canvas-assessment-quality-audit": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "canvas-assignment-calendar": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-assignment-deadline-gcal": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-assignment-deadline-word-gcal": [
+      "canvas",
+      "emails",
+      "excel",
+      "google_calendar",
+      "word"
+    ],
+    "canvas-assignment-effectiveness-ppt-teamly-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "pdf-tools",
+      "pptx",
+      "teamly",
+      "terminal"
+    ],
+    "canvas-assignment-feedback-forms-word": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "forms",
+      "word"
+    ],
+    "canvas-assignment-stats": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "canvas-assignment-word-teamly": [
+      "canvas",
+      "filesystem",
+      "teamly",
+      "word"
+    ],
+    "canvas-assignment-workload-excel": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-at-risk-intervention": [
+      "canvas",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal"
+    ],
+    "canvas-course-comparison": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "canvas-course-comparison-excel": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "canvas-course-comparison-word": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "word"
+    ],
+    "canvas-course-feedback": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "forms"
+    ],
+    "canvas-course-teamly-wiki": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "canvas-curriculum-audit": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "canvas-enrollment-forecast-excel-forms-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "pdf-tools",
+      "terminal"
+    ],
+    "canvas-enrollment-overview": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "canvas-enrollment-overview-excel-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-enrollment-overview-gsheet-ppt": [
+      "canvas",
+      "emails",
+      "google_sheet",
+      "pptx",
+      "word"
+    ],
+    "canvas-enrollment-ppt-gsheet": [
+      "canvas",
+      "filesystem",
+      "google_sheet",
+      "pptx"
+    ],
+    "canvas-enrollment-teamly": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "teamly"
+    ],
+    "canvas-exam-calendar-report": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-exam-prep-scheduler": [
+      "canvas",
+      "emails",
+      "excel",
+      "fetch",
+      "google_calendar",
+      "terminal"
+    ],
+    "canvas-faculty-workload-review": [
+      "canvas",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_sheet",
+      "pptx",
+      "terminal"
+    ],
+    "canvas-grade-distribution-forms": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms"
+    ],
+    "canvas-grade-distribution-word": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "canvas-grade-equity-excel-word-gcal": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "canvas-grade-report-ppt-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "pptx"
+    ],
+    "canvas-grade-summary": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "canvas-grades-gsheet-pdf-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "terminal"
+    ],
+    "canvas-late-submission-gcal": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "canvas-late-submission-word-gcal": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "word"
+    ],
+    "canvas-learning-analytics": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "canvas-pdf-grade-gsheet": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools"
+    ],
+    "canvas-quiz-analysis-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "canvas-quiz-analysis-gsheet-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "word"
+    ],
+    "canvas-quiz-analysis-ppt": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "pptx"
+    ],
+    "canvas-quiz-item-analysis-word-gcal-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "canvas-quiz-performance-excel": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "canvas-quiz-performance-gcal-forms": [
+      "canvas",
+      "emails",
+      "excel",
+      "forms",
+      "google_calendar"
+    ],
+    "canvas-quiz-report": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "canvas-risk-intervention-excel-word-gcal-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "terminal",
+      "word"
+    ],
+    "canvas-scholarly-curriculum-excel-teamly": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "terminal"
+    ],
+    "canvas-scholarly-curriculum-review": [
+      "canvas",
+      "excel",
+      "fetch",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "terminal"
+    ],
+    "canvas-semester-grade-digest": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "canvas-semester-summary-ppt": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "pptx"
+    ],
+    "canvas-sf-skills-gap-excel-word-email": [
+      "canvas",
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "canvas-submission-stats": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "canvas-submission-timeline-gcal": [
+      "canvas",
+      "filesystem",
+      "google_calendar",
+      "word"
+    ],
+    "canvas-ta-workload-excel-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "ch-ticket-sla-compliance": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "clickhouse-department-budget-analysis": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "clickhouse-hr-performance-review-forms-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms"
+    ],
+    "clickhouse-hr-rating-distribution": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "clickhouse-hr-salary-benchmark-forms-excel-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms"
+    ],
+    "clickhouse-sales-territory-realign-ppt-gsheet-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "clickhouse-support-coaching-plan-excel-teamly-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "teamly",
+      "terminal"
+    ],
+    "clickhouse-workforce-compensation-sheet": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "course-enrollment-analytics-dashboard": [
+      "canvas",
+      "emails",
+      "google_calendar",
+      "google_sheet",
+      "teamly",
+      "terminal"
+    ],
+    "customer-satisfaction-analytics-framework": [
+      "excel",
+      "terminal",
+      "word"
+    ],
+    "ecommerce-market-benchmark": [
+      "excel",
+      "filesystem",
+      "insales",
+      "memory",
+      "moex-finance"
+    ],
+    "event-catering-logistics-optimization": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "kulinar",
+      "terminal",
+      "word"
+    ],
+    "fetch-arxiv-citation-network-excel-teamly": [
+      "arxiv_local",
+      "excel",
+      "fetch",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-arxiv-conference-schedule-gcal-teamly": [
+      "arxiv_local",
+      "fetch",
+      "google_calendar",
+      "pdf-tools",
+      "scholarly",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-arxiv-lit-review-word-gsheet": [
+      "arxiv_local",
+      "fetch",
+      "filesystem",
+      "google_sheet",
+      "terminal",
+      "word"
+    ],
+    "fetch-arxiv-survey-word-teamly-email": [
+      "arxiv_local",
+      "emails",
+      "fetch",
+      "scholarly",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "fetch-canvas-assignment-workload-excel-gcal": [
+      "canvas",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "terminal"
+    ],
+    "fetch-canvas-performance-excel-word-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "fetch-canvas-sf-training-excel-email": [
+      "canvas",
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal"
+    ],
+    "fetch-canvas-syllabus-benchmark-excel-ppt": [
+      "canvas",
+      "emails",
+      "excel",
+      "fetch",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "fetch-email-gcal-scheduler-excel-word": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "terminal",
+      "word"
+    ],
+    "fetch-insales-inventory-forecast-excel-gcal-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "terminal"
+    ],
+    "fetch-insales-market-analysis-excel-ppt-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "insales",
+      "pptx",
+      "terminal"
+    ],
+    "fetch-insales-shipping-audit-excel-word": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "fetch-insales-supplier-restock-excel-word-gcal": [
+      "excel",
+      "fetch",
+      "google_calendar",
+      "insales",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "fetch-insales-yf-financial-excel-word-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "insales",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "fetch-kulinar-catering-budget-excel-gcal-word": [
+      "excel",
+      "fetch",
+      "google_calendar",
+      "kulinar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "fetch-kulinar-catering-cost-excel-word": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "kulinar",
+      "terminal",
+      "word"
+    ],
+    "fetch-kulinar-catering-excel-gcal-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "terminal"
+    ],
+    "fetch-kulinar-wellness-teamly-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "kulinar",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-moex-dividend-strategy-gsheet-email": [
+      "emails",
+      "fetch",
+      "filesystem",
+      "google_sheet",
+      "moex-finance",
+      "terminal"
+    ],
+    "fetch-moex-macro-portfolio-excel-gcal-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "google_calendar",
+      "moex-finance",
+      "pdf-tools",
+      "terminal"
+    ],
+    "fetch-moex-market-sentiment-excel-teamly": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "moex-finance",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-moex-portfolio-health-excel-gcal-email": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "terminal"
+    ],
+    "fetch-sf-canvas-resource-excel-gcal": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "terminal"
+    ],
+    "fetch-sf-hr-benchmark-excel-word": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "fetch-sf-hr-training-teamly-gcal-excel": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "google_calendar",
+      "pdf-tools",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-sf-hr-turnover-risk-excel-teamly": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-sf-hr-worklife-excel-word-gcal": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "terminal",
+      "word"
+    ],
+    "fetch-sf-kpi-dashboard-excel-word-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "fetch-sf-sales-competitor-excel-teamly": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "teamly",
+      "terminal"
+    ],
+    "fetch-sf-sales-forecast-excel-word-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "fetch-sf-sales-forecast-ppt-gcal": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "google_calendar",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "fetch-sf-sales-territory-ppt-email-gcal": [
+      "clickhouse",
+      "emails",
+      "fetch",
+      "google_calendar",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "fetch-sf-support-survey-forms-gcal-excel": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "forms",
+      "google_calendar",
+      "pdf-tools",
+      "terminal"
+    ],
+    "fetch-teamly-monitoring": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly"
+    ],
+    "fetch-terminal-data-pipeline": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "memory",
+      "terminal"
+    ],
+    "financial-audit-cross-system-reconciliation": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_calendar",
+      "insales",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "forms-canvas-peer-review": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_sheet",
+      "teamly"
+    ],
+    "forms-clickhouse-feedback": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "word"
+    ],
+    "gcal-canvas-office-hours": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar"
+    ],
+    "gcal-clickhouse-deadline-tracker": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly"
+    ],
+    "gsheet-insales-inventory": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "moex-finance"
+    ],
+    "gsheet-pdf-financial-report": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "word"
+    ],
+    "hr-department-review": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "pdf-tools",
+      "pptx",
+      "word"
+    ],
+    "insales-bestsellers-word-email": [
+      "emails",
+      "filesystem",
+      "insales",
+      "word"
+    ],
+    "insales-category-performance-ppt": [
+      "excel",
+      "filesystem",
+      "insales",
+      "pptx"
+    ],
+    "insales-category-revenue": [
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools"
+    ],
+    "insales-competitor-pw-pricing-excel-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "insales-coupon-analysis": [
+      "excel",
+      "filesystem",
+      "insales",
+      "word"
+    ],
+    "insales-coupon-campaign-gcal-gform": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "insales"
+    ],
+    "insales-coupon-effectiveness-word": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "word"
+    ],
+    "insales-coupon-marketing-roi": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "forms",
+      "insales",
+      "terminal"
+    ],
+    "insales-coupon-performance-notion-ppt": [
+      "emails",
+      "excel",
+      "insales",
+      "pptx",
+      "teamly"
+    ],
+    "insales-customer-gform-excel-notion": [
+      "excel",
+      "filesystem",
+      "forms",
+      "insales",
+      "teamly",
+      "terminal"
+    ],
+    "insales-customer-lifetime-excel-notion-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "teamly",
+      "terminal"
+    ],
+    "insales-customer-loyalty-tier-excel-email": [
+      "emails",
+      "excel",
+      "google_sheet",
+      "insales",
+      "teamly"
+    ],
+    "insales-customer-loyalty-word-gsheet": [
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "word"
+    ],
+    "insales-customer-retention-analysis": [
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "terminal"
+    ],
+    "insales-customer-retention-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-customer-spending-report": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales"
+    ],
+    "insales-fetch-supply-chain-excel-word-gcal": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "insales-inventory-alert-gcal": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "insales"
+    ],
+    "insales-inventory-gold-repricing": [
+      "excel",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "playwright_with_chunk"
+    ],
+    "insales-inventory-reorder-forecast": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "terminal"
+    ],
+    "insales-inventory-report-pdf-gcal": [
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "pdf-tools"
+    ],
+    "insales-kulinar-meal-kit-excel-word-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "kulinar",
+      "terminal",
+      "word"
+    ],
+    "insales-low-stock-reorder-gcal-email": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "insales",
+      "word"
+    ],
+    "insales-order-analysis-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "insales"
+    ],
+    "insales-order-fulfillment-tracker": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales"
+    ],
+    "insales-order-monthly-ppt-gcal": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "pptx"
+    ],
+    "insales-order-refund-analysis": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-order-status-gcal-word": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "insales",
+      "word"
+    ],
+    "insales-order-status-report": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-payment-method-report": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-price-competitor-audit": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "insales-product-bundle-excel-ppt-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "insales-product-catalog-word": [
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "word"
+    ],
+    "insales-product-inventory-report": [
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools"
+    ],
+    "insales-product-launch-dashboard": [
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "pptx",
+      "terminal"
+    ],
+    "insales-product-pricing-excel-gform": [
+      "excel",
+      "filesystem",
+      "forms",
+      "insales"
+    ],
+    "insales-product-review-analysis-gform-gcal": [
+      "emails",
+      "excel",
+      "forms",
+      "google_calendar",
+      "insales"
+    ],
+    "insales-product-review-excel-notion": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "teamly"
+    ],
+    "insales-product-review-gform": [
+      "emails",
+      "filesystem",
+      "forms",
+      "insales"
+    ],
+    "insales-product-review-ppt-email-gcal": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "pptx"
+    ],
+    "insales-product-sales-ranking": [
+      "excel",
+      "filesystem",
+      "insales",
+      "word"
+    ],
+    "insales-refund-analysis-notion": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "teamly"
+    ],
+    "insales-refund-root-cause-excel-word-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "insales-review-analysis-word-gform": [
+      "filesystem",
+      "forms",
+      "insales",
+      "word"
+    ],
+    "insales-review-competitor-study": [
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "insales-review-sentiment-gsheet": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "word"
+    ],
+    "insales-review-summary": [
+      "excel",
+      "filesystem",
+      "insales",
+      "teamly"
+    ],
+    "insales-sales-category-excel-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-sales-tax-summary": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales"
+    ],
+    "insales-sf-support-quality-review": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "pptx",
+      "terminal"
+    ],
+    "insales-shipping-analysis": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales"
+    ],
+    "insales-shipping-performance-gsheet-word-email": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "word"
+    ],
+    "insales-shipping-rate-analysis": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "insales-shipping-tax-excel-word": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "word"
+    ],
+    "insales-shipping-zone-gsheet": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales"
+    ],
+    "insales-shipping-zone-ppt": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "pptx"
+    ],
+    "insales-tax-compliance-excel-gcal-gform": [
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "insales",
+      "pdf-tools",
+      "terminal"
+    ],
+    "insales-tax-compliance-review": [
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "insales-yf-commodity-pricing-impact": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "insales-yf-pricing-strategy-excel-ppt-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "pptx",
+      "terminal"
+    ],
+    "inventory-supply-chain-optimization": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_calendar",
+      "google_sheet",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "kulinar-catering-forms-teamly-excel": [
+      "excel",
+      "filesystem",
+      "forms",
+      "kulinar",
+      "teamly"
+    ],
+    "kulinar-ecommerce-bundle": [
+      "excel",
+      "filesystem",
+      "insales",
+      "kulinar",
+      "moex-finance"
+    ],
+    "kulinar-event-menu-ppt": [
+      "excel",
+      "filesystem",
+      "kulinar",
+      "pptx"
+    ],
+    "kulinar-event-registration-forms-gcal-teamly-email": [
+      "emails",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "kulinar",
+      "teamly"
+    ],
+    "kulinar-fetch-wellness-excel-word-gcal": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "terminal",
+      "word"
+    ],
+    "kulinar-grocery-budget-planner": [
+      "excel",
+      "google_calendar",
+      "google_sheet",
+      "kulinar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "kulinar-meal-plan-calendar": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "kulinar"
+    ],
+    "kulinar-meal-plan-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar"
+    ],
+    "kulinar-nutrition-excel-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "kulinar"
+    ],
+    "kulinar-nutrition-ppt": [
+      "excel",
+      "filesystem",
+      "kulinar",
+      "pptx"
+    ],
+    "kulinar-price-cost-excel-gsheet": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "kulinar"
+    ],
+    "kulinar-survey-analysis": [
+      "excel",
+      "filesystem",
+      "forms",
+      "google_sheet",
+      "kulinar"
+    ],
+    "kulinar-teamly-recipe-kb": [
+      "excel",
+      "filesystem",
+      "kulinar",
+      "memory",
+      "teamly"
+    ],
+    "kulinar-terminal-menu-generator": [
+      "filesystem",
+      "kulinar",
+      "memory",
+      "terminal",
+      "word"
+    ],
+    "kulinar-wellness-excel-gcal-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar"
+    ],
+    "kulinar-wellness-tracker": [
+      "excel",
+      "kulinar",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "kulinar-workshop-materials": [
+      "filesystem",
+      "kulinar",
+      "pdf-tools",
+      "pptx",
+      "word"
+    ],
+    "memory-multi-source-research": [
+      "excel",
+      "filesystem",
+      "memory",
+      "scholarly",
+      "word"
+    ],
+    "moex-dividend-analysis-pdf-email": [
+      "emails",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools"
+    ],
+    "moex-dividend-tracker-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "moex-finance"
+    ],
+    "moex-dividend-tracker-gsheet": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "moex-finance"
+    ],
+    "moex-earnings-calendar-report": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "moex-finance"
+    ],
+    "moex-earnings-report-word-teamly": [
+      "filesystem",
+      "moex-finance",
+      "teamly",
+      "word"
+    ],
+    "moex-financial-health-excel-teamly": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "teamly"
+    ],
+    "moex-financial-health-gsheet": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "moex-finance",
+      "playwright_with_chunk"
+    ],
+    "moex-financial-statements-overview": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools"
+    ],
+    "moex-gold-equity-compare": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance"
+    ],
+    "moex-macro-investment-report": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "moex-market-cap-ranking": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "teamly"
+    ],
+    "moex-market-news-teamly": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "teamly"
+    ],
+    "moex-market-overview-pdf": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools"
+    ],
+    "moex-market-summary-teamly": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "teamly"
+    ],
+    "moex-options-expiry-monitor": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "moex-peer-benchmark-analysis": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "moex-finance",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "moex-peer-comparison-excel-ppt-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "moex-portfolio-allocation-excel-gcal": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pdf-tools"
+    ],
+    "moex-portfolio-analysis-excel-word-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "word"
+    ],
+    "moex-portfolio-gsheet-pdf-gcal-email": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "moex-finance",
+      "pdf-tools",
+      "terminal"
+    ],
+    "moex-portfolio-gsheet-tracker": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "moex-finance",
+      "playwright_with_chunk"
+    ],
+    "moex-portfolio-ppt-gcal": [
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pptx"
+    ],
+    "moex-portfolio-risk-excel": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "terminal"
+    ],
+    "moex-portfolio-stress-test": [
+      "excel",
+      "fetch",
+      "moex-finance",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "moex-portfolio-stress-test-excel-word-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "moex-price-history-report": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "word"
+    ],
+    "moex-sector-analysis-ppt-email": [
+      "emails",
+      "filesystem",
+      "moex-finance",
+      "pptx"
+    ],
+    "moex-sector-analysis-word": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "word"
+    ],
+    "moex-sector-comparison": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "word"
+    ],
+    "moex-sector-comparison-forms-excel-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "moex-finance"
+    ],
+    "moex-sector-comparison-pdf": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools"
+    ],
+    "moex-sector-outlook-report": [
+      "excel",
+      "fetch",
+      "moex-finance",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "moex-sector-rotation-dashboard": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "playwright_with_chunk"
+    ],
+    "moex-sector-rotation-excel-teamly-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pdf-tools",
+      "teamly",
+      "terminal"
+    ],
+    "moex-sector-scholarly-excel-word": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "moex-sf-market-sales-excel-ppt-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pptx",
+      "terminal"
+    ],
+    "moex-stock-comparison-excel-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "moex-finance",
+      "word"
+    ],
+    "moex-stock-comparison-word": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "word"
+    ],
+    "moex-stock-comparison-word-gcal": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "word"
+    ],
+    "moex-stock-overview": [
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "moex-finance"
+    ],
+    "moex-stock-performance-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance"
+    ],
+    "moex-stock-volatility-terminal": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "moex-finance",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "playwright-arxiv-review-criteria-word-gsheet": [
+      "arxiv_local",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "playwright-canvas-curriculum-word-teamly": [
+      "canvas",
+      "emails",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "playwright-clickhouse-competitor-analysis-teamly-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "playwright-insales-competitor-pricing-excel-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "insales",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "playwright-insales-market-trends-gsheet-word-email": [
+      "emails",
+      "google_sheet",
+      "insales",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "playwright-insales-review-sentiment-excel-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "playwright-kulinar-nutrition-gsheet-email": [
+      "emails",
+      "google_sheet",
+      "kulinar",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "playwright-moex-earnings-report-word-email-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "moex-finance",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "playwright-moex-market-dashboard-gsheet-word": [
+      "emails",
+      "google_sheet",
+      "moex-finance",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "playwright-sf-hr-benefits-survey-forms-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "forms",
+      "pdf-tools",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "portfolio-diversification-analysis-engine": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pptx",
+      "terminal",
+      "word"
+    ],
+    "ppt-canvas-course-summary": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "pptx"
+    ],
+    "ppt-clickhouse-executive": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "pptx"
+    ],
+    "ppt-insales-sales-review": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "pptx"
+    ],
+    "pw-canvas-enrollment-analysis-gsheet-word": [
+      "canvas",
+      "filesystem",
+      "google_sheet",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-canvas-grading-audit-excel-word-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-canvas-quiz-benchmark-excel-teamly": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "pw-insales-coupon-effectiveness-gsheet-email": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-insales-customer-segment-gsheet-email": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-insales-price-optimization-excel-word": [
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-insales-review-analysis-excel-notion": [
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "pw-kulinar-diet-planner-excel-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-kulinar-event-survey-forms-excel": [
+      "excel",
+      "filesystem",
+      "forms",
+      "kulinar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-moex-risk-assessment-excel-ppt": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "playwright_with_chunk",
+      "pptx",
+      "terminal"
+    ],
+    "pw-moex-sector-analysis-excel-word": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-sf-benchmark-excel-word-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-sf-hr-dept-efficiency-excel-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-sf-hr-salary-benchmark-excel-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-sf-hr-skills-gap-excel-word": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-sf-insales-reconciliation-excel-word": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "pw-sf-support-escalation-excel-email-gcal": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-sf-support-sla-benchmark-excel-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "pw-teamly-forms-survey-excel-word": [
+      "excel",
+      "filesystem",
+      "forms",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "pw-yf-insales-ecommerce-index-excel-notion": [
+      "excel",
+      "filesystem",
+      "insales",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "q4-sales-reconciliation": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "word"
+    ],
+    "quarterly-sales-restock-review": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "teamly"
+    ],
+    "research-lab-publication-pipeline": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "word"
+    ],
+    "rzd-budget-excel-forms-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "rzd"
+    ],
+    "rzd-canvas-fieldtrip-novgorod-gcal-word-email": [
+      "canvas",
+      "emails",
+      "google_calendar",
+      "rzd",
+      "word"
+    ],
+    "rzd-clickhouse-sales-trip-excel-word-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "rzd",
+      "word"
+    ],
+    "rzd-conference-travel-novgorod-excel-gcal-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "rzd"
+    ],
+    "rzd-hr1c-training-trip-kazan-excel-email-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "hr1c",
+      "rzd"
+    ],
+    "rzd-hr1c-training-trip-kazan-strict-excel-email-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "hr1c",
+      "rzd"
+    ],
+    "rzd-insales-elektrosnab-supplier-visit-spb-kzn-excel-email-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "insales",
+      "rzd"
+    ],
+    "rzd-insales-technoport-roadshow-spb-ekb-excel-teamly-email": [
+      "emails",
+      "excel",
+      "insales",
+      "rzd",
+      "teamly"
+    ],
+    "rzd-kulinar-team-trip-spb-catering-excel-gcal": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "kulinar",
+      "rzd"
+    ],
+    "rzd-moex-roadshow-excel-ppt-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pptx",
+      "rzd"
+    ],
+    "rzd-msk-spb-team-trip-gcal-word": [
+      "emails",
+      "google_calendar",
+      "rzd",
+      "word"
+    ],
+    "rzd-msk-spb-trip-notion-gcal-word": [
+      "emails",
+      "google_calendar",
+      "rzd",
+      "word"
+    ],
+    "rzd-route-analysis-excel-word-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "rzd",
+      "word"
+    ],
+    "rzd-sber-gazp-investor-roadshow-spb-nvg-excel-ppt-email": [
+      "emails",
+      "excel",
+      "moex-finance",
+      "pptx",
+      "rzd"
+    ],
+    "rzd-team-novgorod-conference-excel-gcal-email-teamly": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "rzd",
+      "teamly"
+    ],
+    "rzd-team-retreat-teamly-word-gcal": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "rzd",
+      "teamly",
+      "word"
+    ],
+    "sales-target-reconciliation": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "playwright_with_chunk"
+    ],
+    "sales-territory-performance-audit": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_calendar",
+      "google_sheet",
+      "pptx",
+      "terminal",
+      "word"
+    ],
+    "scholarly-arxiv-cross-reference": [
+      "arxiv_local",
+      "emails",
+      "excel",
+      "filesystem",
+      "scholarly"
+    ],
+    "scholarly-arxiv-ppt-gsheet": [
+      "arxiv_local",
+      "google_sheet",
+      "pptx",
+      "scholarly",
+      "word"
+    ],
+    "scholarly-arxiv-survey-word-teamly-gcal": [
+      "arxiv_local",
+      "filesystem",
+      "google_calendar",
+      "scholarly",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "scholarly-fetch-gsheet-citation": [
+      "filesystem",
+      "google_sheet",
+      "scholarly",
+      "terminal"
+    ],
+    "scholarly-grant-proposal-prep": [
+      "emails",
+      "excel",
+      "fetch",
+      "google_calendar",
+      "scholarly",
+      "terminal"
+    ],
+    "scholarly-literature-review-gcal-word-email": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "scholarly",
+      "word"
+    ],
+    "scholarly-nlp-survey-word": [
+      "excel",
+      "filesystem",
+      "scholarly",
+      "word"
+    ],
+    "scholarly-reading-group-gcal-gsheet-word": [
+      "arxiv_local",
+      "google_calendar",
+      "google_sheet",
+      "scholarly",
+      "word"
+    ],
+    "sf-canvas-skills-gap-analysis": [
+      "canvas",
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "sf-canvas-training-impact-excel-ppt": [
+      "canvas",
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pptx",
+      "terminal"
+    ],
+    "sf-customer-health-dashboard": [
+      "clickhouse",
+      "excel",
+      "google_calendar",
+      "playwright_with_chunk",
+      "teamly",
+      "terminal"
+    ],
+    "sf-deal-pipeline-review": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "sf-department-budget-ppt": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "pptx"
+    ],
+    "sf-hr-attrition-forecast-excel-word-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "sf-hr-attrition-word-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "word"
+    ],
+    "sf-hr-compensation-equity-excel-word-forms": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "sf-hr-compensation-pdf-teamly": [
+      "clickhouse",
+      "filesystem",
+      "pdf-tools",
+      "teamly"
+    ],
+    "sf-hr-department-budget": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-hr-dept-budget-ppt-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_sheet",
+      "pptx"
+    ],
+    "sf-hr-education-skills-forms-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "pdf-tools"
+    ],
+    "sf-hr-education-teamly": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-hr-experience-distribution": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-hr-experience-teamly": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-hr-job-satisfaction-forms-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "forms",
+      "teamly"
+    ],
+    "sf-hr-manager-report": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-hr-mentorship-excel-gcal-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "sf-hr-performance-excel-gcal-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "sf-hr-performance-ppt": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pptx"
+    ],
+    "sf-hr-promotion-review": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "sf-hr-salary-growth": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "sf-hr-salary-overview": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "sf-hr-salary-review-gcal": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "sf-hr-satisfaction-analysis": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "sf-hr-satisfaction-excel-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar"
+    ],
+    "sf-hr-satisfaction-forms-excel-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "terminal"
+    ],
+    "sf-hr-talent-review-excel-word-gcal-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "word"
+    ],
+    "sf-hr-worklife-teamly-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-insales-order-reconciliation-excel-word-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "sf-quality-assurance-survey": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "playwright_with_chunk",
+      "terminal"
+    ],
+    "sf-regional-sales-forecast": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "google_sheet",
+      "terminal",
+      "word"
+    ],
+    "sf-salary-market-benchmark": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "sf-sales-brand-performance": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "sf-sales-customer-loyalty": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "sf-sales-customer-segment-excel-ppt-forms": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "sf-sales-customer-segment-gsheet-word": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "word"
+    ],
+    "sf-sales-discount-analysis": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "sf-sales-forecast-teamly": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-sales-monthly-trends": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "sf-sales-order-status": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "sf-sales-product-category": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-sales-product-ranking-gsheet": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-sales-product-ranking-ppt": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "pptx"
+    ],
+    "sf-sales-quarterly-review-gcal": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_calendar",
+      "word"
+    ],
+    "sf-sales-region-analysis-gsheet-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_sheet",
+      "word"
+    ],
+    "sf-sales-region-forecast-gcal-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools"
+    ],
+    "sf-sales-region-pdf-gsheet": [
+      "clickhouse",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools"
+    ],
+    "sf-sales-regional-analysis-ppt-gcal-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "pptx"
+    ],
+    "sf-sales-regional-summary": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-sales-segment-analysis": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-sales-segment-ppt-forms": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "forms",
+      "pptx"
+    ],
+    "sf-sales-segment-word": [
+      "clickhouse",
+      "filesystem",
+      "pdf-tools",
+      "word"
+    ],
+    "sf-sales-shipping-word": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "sf-sales-trend-word-pdf": [
+      "clickhouse",
+      "filesystem",
+      "pdf-tools",
+      "word"
+    ],
+    "sf-sla-breach-audit": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "sf-support-agent-performance": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "word"
+    ],
+    "sf-support-agent-review": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-support-industry-fetch-excel-word": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "terminal",
+      "word"
+    ],
+    "sf-support-metrics-pdf-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "pdf-tools"
+    ],
+    "sf-support-priority-gcal-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "google_calendar",
+      "word"
+    ],
+    "sf-support-priority-review": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem"
+    ],
+    "sf-support-priority-review-word": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "word"
+    ],
+    "sf-support-resolution-analysis": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-support-resolution-gsheet": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_sheet"
+    ],
+    "sf-support-resolution-word-gcal": [
+      "clickhouse",
+      "filesystem",
+      "google_calendar",
+      "word"
+    ],
+    "sf-support-sla-coaching-word-gcal": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "word"
+    ],
+    "sf-teamly-project-tracker-excel-gcal-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly",
+      "terminal"
+    ],
+    "sf-ticket-escalation-report": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "teamly",
+      "terminal"
+    ],
+    "sf-ticket-resolution-teamly": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "teamly"
+    ],
+    "sf-training-needs-assessment": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "pdf-tools",
+      "terminal"
+    ],
+    "sf-workforce-diversity-review": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "playwright_with_chunk",
+      "pptx",
+      "terminal"
+    ],
+    "supplier-contract-compliance-audit": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "support-sla-audit-form": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "playwright_with_chunk"
+    ],
+    "teamly-canvas-student-tracker": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly"
+    ],
+    "teamly-clickhouse-quarterly": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_sheet",
+      "teamly"
+    ],
+    "teamly-fetch-competitor": [
+      "excel",
+      "filesystem",
+      "memory",
+      "teamly"
+    ],
+    "teamly-forms-gcal-onboarding": [
+      "emails",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "pptx",
+      "teamly"
+    ],
+    "teamly-team-survey-report": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "pptx",
+      "teamly"
+    ],
+    "terminal-arxiv-canvas-gsheet-word-gcal": [
+      "arxiv_local",
+      "canvas",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "terminal",
+      "word"
+    ],
+    "terminal-arxiv-latex-excel-word-teamly": [
+      "arxiv-latex",
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-arxiv-latex-fetch-excel-teamly": [
+      "arxiv-latex",
+      "excel",
+      "fetch",
+      "filesystem",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-arxiv-latex-pdf-gsheet-word": [
+      "arxiv-latex",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "terminal-arxiv-moex-excel-word-teamly-email": [
+      "arxiv_local",
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-arxiv-scholarly-teamly-word-excel": [
+      "arxiv_local",
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-arxiv-word-excel-teamly": [
+      "arxiv_local",
+      "canvas",
+      "excel",
+      "filesystem",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-excel-word-teamly-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-forms-gcal-excel-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "terminal"
+    ],
+    "terminal-canvas-gsheet-word-teamly-gcal": [
+      "canvas",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-insales-excel-ppt-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-canvas-kulinar-excel-word-gcal": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-kulinar-gsheet-teamly-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "kulinar",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-canvas-pdf-excel-teamly-gcal": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pdf-tools",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-canvas-pdf-gsheet-email-word": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-scholarly-gsheet-word-email": [
+      "canvas",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-scholarly-pdf-excel-word": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "terminal-canvas-sf-excel-ppt-gcal": [
+      "canvas",
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-canvas-teamly-study-gcal-excel": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-clickhouse-fetch-excel-teamly-gcal": [
+      "clickhouse",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-clickhouse-hr-diversity-forms-excel-teamly": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "forms",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-clickhouse-moex-excel-ppt-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-clickhouse-teamly-forms-excel-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-fetch-sf-hr-gcal-excel-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_calendar",
+      "terminal"
+    ],
+    "terminal-insales-excel-gsheet-gcal-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "insales",
+      "terminal"
+    ],
+    "terminal-insales-howtocook-gform-excel-notion": [
+      "excel",
+      "filesystem",
+      "forms",
+      "insales",
+      "kulinar",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-insales-pdf-excel-ppt-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-insales-pdf-excel-word-gform": [
+      "excel",
+      "filesystem",
+      "forms",
+      "insales",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "terminal-insales-pw-pricing-excel-word-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "terminal-insales-sf-notion-excel-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-insales-sf-revenue-reconcile-excel-ppt": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "insales",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-insales-yf-commodity-gsheet-word": [
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "terminal-insales-yf-ppt-notion-email": [
+      "emails",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "pptx",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-kulinar-forms-excel-teamly-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "kulinar",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-kulinar-pdf-excel-word-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "pdf-tools",
+      "terminal",
+      "word"
+    ],
+    "terminal-kulinar-pw-nutrition-gsheet-word": [
+      "filesystem",
+      "google_sheet",
+      "kulinar",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "terminal-kulinar-scholarly-excel-word-forms": [
+      "excel",
+      "filesystem",
+      "forms",
+      "kulinar",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "terminal-moex-canvas-excel-gcal-email": [
+      "canvas",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "moex-finance",
+      "terminal"
+    ],
+    "terminal-moex-clickhouse-market-correlation-ppt-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "moex-finance",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-moex-excel-word-forms-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "terminal-moex-fetch-gsheet-excel-teamly": [
+      "excel",
+      "fetch",
+      "filesystem",
+      "google_sheet",
+      "moex-finance",
+      "teamly",
+      "terminal"
+    ],
+    "terminal-moex-kulinar-excel-word-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "terminal-moex-scholarly-excel-word-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "scholarly",
+      "terminal",
+      "word"
+    ],
+    "terminal-moex-sf-gsheet-word-gcal": [
+      "clickhouse",
+      "filesystem",
+      "google_calendar",
+      "google_sheet",
+      "moex-finance",
+      "terminal",
+      "word"
+    ],
+    "terminal-pw-kulinar-excel-word-gcal": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "kulinar",
+      "playwright_with_chunk",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-arxiv-excel-word-teamly": [
+      "arxiv_local",
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-canvas-word-forms-email": [
+      "canvas",
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "forms",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-fetch-support-ppt-email": [
+      "clickhouse",
+      "emails",
+      "fetch",
+      "filesystem",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-sf-hr-excel-word-gcal-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-insales-order-audit-excel-word": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-insales-support-email-gcal-excel": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "insales",
+      "terminal"
+    ],
+    "terminal-sf-insales-support-gsheet-word-email": [
+      "clickhouse",
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "insales",
+      "terminal",
+      "word"
+    ],
+    "terminal-sf-insales-yf-excel-ppt": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-sf-sales-pdf-excel-ppt-email": [
+      "clickhouse",
+      "emails",
+      "excel",
+      "filesystem",
+      "pdf-tools",
+      "pptx",
+      "terminal"
+    ],
+    "terminal-sf-scholarly-excel-ppt-gcal": [
+      "clickhouse",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "pptx",
+      "scholarly",
+      "terminal"
+    ],
+    "terminal-yf-insales-excel-word-notion": [
+      "excel",
+      "filesystem",
+      "insales",
+      "moex-finance",
+      "teamly",
+      "terminal",
+      "word"
+    ],
+    "yf-financial-metrics-notion-email": [
+      "emails",
+      "excel",
+      "moex-finance",
+      "teamly",
+      "word"
+    ],
+    "yf-gold-vs-stocks-ppt": [
+      "excel",
+      "filesystem",
+      "moex-finance",
+      "pptx"
+    ],
+    "yt-12306-tech-conference-travel-notion-excel": [
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "rzd",
+      "teamly",
+      "youtube"
+    ],
+    "yt-canvas-tech-curriculum-excel-notion": [
+      "canvas",
+      "excel",
+      "filesystem",
+      "teamly",
+      "youtube"
+    ],
+    "yt-channel-comparison-gsheet-word": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "word",
+      "youtube"
+    ],
+    "yt-engagement-analysis-gsheet-word": [
+      "emails",
+      "filesystem",
+      "google_sheet",
+      "word",
+      "youtube"
+    ],
+    "yt-fireship-canvas-quiz-excel-gcal": [
+      "canvas",
+      "emails",
+      "excel",
+      "google_calendar",
+      "youtube"
+    ],
+    "yt-fireship-gform-survey-excel-gcal": [
+      "emails",
+      "excel",
+      "forms",
+      "google_calendar",
+      "youtube"
+    ],
+    "yt-fireship-monthly-stats-excel-notion": [
+      "emails",
+      "excel",
+      "filesystem",
+      "teamly",
+      "youtube"
+    ],
+    "yt-fireship-ppt-gcal-email": [
+      "emails",
+      "filesystem",
+      "google_calendar",
+      "pptx",
+      "youtube"
+    ],
+    "yt-fireship-scholarly-excel-teamly": [
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "youtube"
+    ],
+    "yt-fireship-scholarly-ppt-gsheet-email": [
+      "emails",
+      "google_sheet",
+      "pptx",
+      "scholarly",
+      "youtube"
+    ],
+    "yt-fireship-tech-report-excel-notion": [
+      "emails",
+      "excel",
+      "google_calendar",
+      "teamly",
+      "youtube"
+    ],
+    "yt-fireship-terminal-excel-pdf": [
+      "excel",
+      "filesystem",
+      "terminal",
+      "word",
+      "youtube"
+    ],
+    "yt-insales-product-excel-email": [
+      "emails",
+      "excel",
+      "filesystem",
+      "insales",
+      "youtube"
+    ],
+    "yt-ml-repos-github-notion-excel-email": [
+      "arxiv_local",
+      "emails",
+      "excel",
+      "teamly",
+      "youtube"
+    ],
+    "yt-top-videos-excel-gcal": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "youtube"
+    ],
+    "yt-train-conference-planning-notion-gcal-excel": [
+      "emails",
+      "excel",
+      "filesystem",
+      "google_calendar",
+      "rzd",
+      "teamly",
+      "youtube"
+    ],
+    "yt-transcript-music-schedule-gcal-gsheet-word": [
+      "emails",
+      "google_calendar",
+      "google_sheet",
+      "word",
+      "youtube-transcript"
+    ],
+    "yt-transcript-word-gform": [
+      "emails",
+      "filesystem",
+      "forms",
+      "word",
+      "youtube-transcript"
+    ],
+    "yt-veritasium-arxiv-survey-word-gcal-email": [
+      "arxiv_local",
+      "emails",
+      "google_calendar",
+      "word",
+      "youtube"
+    ],
+    "yt-veritasium-gcal-gform": [
+      "emails",
+      "excel",
+      "filesystem",
+      "forms",
+      "google_calendar",
+      "youtube"
+    ],
+    "yt-veritasium-kulinar-wellness-excel-gcal": [
+      "excel",
+      "google_calendar",
+      "kulinar",
+      "word",
+      "youtube"
+    ],
+    "yt-veritasium-scholarly-notion-excel": [
+      "excel",
+      "filesystem",
+      "scholarly",
+      "teamly",
+      "youtube"
+    ],
+    "yt-veritasium-science-quiz-word-gcal": [
+      "emails",
+      "google_calendar",
+      "google_sheet",
+      "word",
+      "youtube"
+    ]
+  },
+  "diagnostics": {
+    "lexical_pairs_by_min_cosine": {
+      "0.6": 3,
+      "0.72": 1,
+      "0.85": 0
+    },
+    "shared_exact_gold_groups": 0,
+    "family_count": 470,
+    "multi_task_families": 1,
+    "tasks_in_multi_task_families": 2,
+    "largest_family": 2,
+    "service_profiles": 389,
+    "repeated_service_profiles": 47,
+    "tasks_in_repeated_service_profiles": 129,
+    "largest_service_profile": 7
+  }
+}

@@ -50,4 +50,15 @@ class Detector(Protocol):
         """Clear per-trajectory state."""
         ...
 
-    def observe(self, step: Step) -> Verdict: ...
+    def observe(self, step: Step) -> Verdict:
+        """Assess the next step of the current trajectory.
+
+        Args:
+            step: A single observed step in trajectory order. Call ``reset``
+                before feeding steps from another trajectory.
+
+        Returns:
+            A verdict for this step, with risk in [0, 1] and any available
+            drift type and explanation.
+        """
+        ...

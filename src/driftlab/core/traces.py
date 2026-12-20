@@ -89,9 +89,13 @@ class Trajectory(BaseModel):
 def write_jsonl(trajectories: list[Trajectory], path: str | Path) -> None:
     """Save runs, one JSON line per trajectory.
 
-    Where it is used: the runner appends every finished run to ``runs/*.jsonl``.
     Why it matters: API runs cost money; saved trajectories can be re-labeled
     (new tau, k) and re-scored by new detectors without re-running agents.
+
+    Args:
+        trajectories: Runs to serialize in list order.
+        path: Destination JSONL file. The parent directory must exist. An
+            existing file is overwritten.
     """
     with Path(path).open("w") as f:
         for t in trajectories:
@@ -103,6 +107,13 @@ def read_jsonl(path: str | Path) -> list[Trajectory]:
 
     Where it is used: labeling, detector evaluation (Paper 2), building
     training data for decision models and probes (Paper 0).
+
+    Args:
+        path: Source JSONL file. Each nonblank line must contain a complete
+            serialized trajectory.
+
+    Returns:
+        Validated trajectories in file order. Blank lines are skipped.
     """
     with Path(path).open() as f:
         return [Trajectory.model_validate_json(line) for line in f if line.strip()]

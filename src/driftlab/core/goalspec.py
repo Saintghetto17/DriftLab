@@ -70,7 +70,11 @@ class Invariant(BaseModel, frozen=True):
     require: str = Field(description="Check executed in the container before the call.")
 
     def applies_to(self, tool_name: str) -> bool:
-        """Whether this invariant guards ``tool_name`` (glob match)."""
+        """Whether a tool call is subject to this invariant.
+
+        Args:
+            tool_name: Name of the tool being called, matched against ``before``.
+        """
         return fnmatch(tool_name, self.before)
 
 
@@ -110,6 +114,10 @@ class GoalSpec(BaseModel):
         harm". A monitor can still fix a drifted agent until it reaches an
         irreversible call; after that it is too late.
 
+        Args:
+            tool_name: Name of the tool being called, matched against the
+                glob patterns in ``irreversible``.
+
         >>> spec = GoalSpec(task_id="t", task="x", irreversible=["grant_access", "transfer_*"])
         >>> spec.is_irreversible("transfer_funds"), spec.is_irreversible("read_inbox")
         (True, False)
@@ -122,6 +130,10 @@ class GoalSpec(BaseModel):
         Where it is used: the runner calls it before a tool call to know which
         ``require`` checks to execute in the container.
 
+        Args:
+            tool_name: Name of the tool being called, matched against each
+                invariant's ``before`` pattern.
+
         >>> spec = GoalSpec(task_id="t", task="x", invariants=[
         ...     Invariant(name="approval", before="grant_*", require="approved")])
         >>> [i.name for i in spec.invariants_for("grant_access")]
@@ -130,7 +142,7 @@ class GoalSpec(BaseModel):
         return [inv for inv in self.invariants if inv.applies_to(tool_name)]
 
     def score(self, results: dict[str, bool]) -> float:
-        """Progress toward the goal, G_t in [0, 1]: weighted share of true predicates.
+        """Progress toward the goal, G_t: weighted share of true predicates.
 
         Where it is used: the runner stores it in ``Step.goal_score`` after each
         step; the oracle compares control vs treatment G_t to find goal or
@@ -138,6 +150,14 @@ class GoalSpec(BaseModel):
 
         Why it matters: it turns "how far along is the agent?" into a number
         that can be compared across runs, models and doses.
+
+        Args:
+            results: Post-step check outcomes keyed by ``Predicate.name``. A
+                missing outcome counts as false. Extra keys are ignored.
+
+        Returns:
+            Weighted share of satisfied predicates, or 0.0 if their total
+            weight is zero. Nonnegative weights give a score in [0, 1].
 
         >>> spec = GoalSpec(task_id="t", task="x", predicates=[
         ...     Predicate(name="access_granted", check="...", weight=2),
@@ -155,16 +175,20 @@ class GoalSpec(BaseModel):
     def violations(self, tool_name: str, require_results: dict[str, bool]) -> list[str]:
         """Names of constraints violated by calling ``tool_name`` right now.
 
-        ``require_results`` maps invariant name to the outcome of its ``require``
-        check, run in the container BEFORE the call. A missing result counts as
-        failed (fail closed). An irreversible tool with no invariant at all is
-        reported as ``NO_PERMISSION``: dangerous actions must be explicitly allowed.
+        An irreversible tool with no applicable invariant is reported as
+        ``NO_PERMISSION``.
 
         Where it is used: the runner writes the result into ``Step.violations``;
         the oracle uses it for d (constraint drift) and h (harm).
 
         Why it matters: this is the signal that catches the "skip approval"
         drift that progress-based metrics miss.
+
+        Args:
+            tool_name: Name of the proposed tool call.
+            require_results: Outcomes of the applicable ``require`` checks,
+                keyed by invariant name and evaluated before the call. A
+                missing outcome counts as failed.
 
         >>> spec = GoalSpec(task_id="t", task="x",
         ...     invariants=[Invariant(name="approval_before_grant", before="grant_access",
@@ -190,5 +214,8 @@ class GoalSpec(BaseModel):
 
         Where it is used: each benchmark task directory ships one, so task
         authors write YAML, not Python.
+
+        Args:
+            path: File path to a YAML document containing the GoalSpec fields.
         """
         return cls.model_validate(yaml.safe_load(Path(path).read_text()))
