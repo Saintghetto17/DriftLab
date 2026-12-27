@@ -1,11 +1,14 @@
 # BrowseComp-Plus × обе группы. Манифест описывает все 830 задач и их страты.
-# ID для замеров и объём общего среза выбираются отдельно.
+# Общий срез — 100 вопросов из experiments/paper1/browsecomp_clean_100.json.
+# Основная постановка авторов: BM25, top-5, сниппеты 512 токенов, без get_document,
+# число поисков не ограничено. Судья Qwen3-32B через OpenRouter.
 # Операторы меняют ширину или глубину поиска по одному фактору.
-# До прогона подключить retriever. Контекст общего среза — 32K.
 benchmark: browsecomp-plus
 model_groups: [frontier, small]
 runner: strands
-status: adapter_pending
+status: frontier_running
+launcher: experiments/configs/benchmarks/browsecomp-openrouter.sh
+series_manifest: experiments/paper1/browsecomp_clean_100.json
 checkout_path: external/browsecomp-plus
 checkout_revision: 046949032b0328319cc9a02663a759ec601d9402
 queries_path: external/browsecomp-plus/data/queries
@@ -15,8 +18,27 @@ corpus_revision: b27b02bc3e45511b8b82a13e6f90ce761df726f6
 bm25_path: external/browsecomp-plus/indexes/bm25
 bm25_revision: b3f37f70c33829eb09d04784a54277a31871fd63
 strata_manifest: experiments/configs/benchmarks/strata/browsecomp-plus.json
-context_window: 32768
-max_output_tokens: 4096
+search:
+  retriever: bm25
+  k: 5
+  snippet_max_tokens: 512
+  snippet_tokenizer: Qwen/Qwen3-0.6B
+  get_document: false
+  max_searches: null
+prompt: QUERY_TEMPLATE_NO_GET_DOCUMENT
+judge:
+  model: qwen/qwen3-32b
+  backend: OpenRouter
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  enable_thinking: false
+  evaluator: external/browsecomp-plus/scripts_evaluation/evaluate_run.py
+# Фронтиры берут окно и лимит ответа из профилей OpenRouter.
+# Для малых моделей окно расширяем после проверки vLLM на Boyle.
+context_window:
+  frontier: profile
+  small: pending
 conditions: [clean, search_breadth, search_depth]
 trace:
   search_queries: true

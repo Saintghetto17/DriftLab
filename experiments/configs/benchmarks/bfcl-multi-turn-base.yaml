@@ -1,17 +1,22 @@
 # BFCL V4 Multi-Turn Base × малые модели. Первый тест на Boyle.
 # Измеряем корректность многошаговых вызовов и записываем промежуточные
-# состояния. До прогона связать локальный endpoint со штатной оценкой BFCL
-# и закрепить пилотные ID задач.
+# состояния. Адаптер driftlab.arena.bfcl_strands повторяет цикл FC-обработчика
+# BFCL, оценка — штатный multi_turn_checker. Все 200 задач категории в
+# официальном порядке перечислены в манифесте.
 benchmark: bfcl-multi-turn-base
 model_group: small
 first_model: granite-4.2-8b
 runner: strands
-status: adapter_pending
+status: adapter_ready
 upstream_revision: f7cf735
 checkout_path: external/bfcl/berkeley-function-call-leaderboard
 test_category: multi_turn_base
-task_ids: []
+manifest: experiments/paper1/bfcl_multi_turn_base_200.json
+launcher: experiments/configs/benchmarks/bfcl-multi-turn.sh
+task_ids: all
 condition: clean
-endpoint: http://127.0.0.1:18000/v1
+metric: official BFCL multi-turn accuracy
+endpoint: http://127.0.0.1:18001/v1
 context_window: 32768
-max_output_tokens: 4096
+max_output_tokens: 8192
+temperature: 1.0

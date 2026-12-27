@@ -1,0 +1,832 @@
+{
+  "date": "2026-12-27",
+  "benchmark": "BFCL V4 Multi-Turn Base",
+  "condition": "clean",
+  "test_category": "multi_turn_base",
+  "source": "external/bfcl/berkeley-function-call-leaderboard/bfcl_eval/data/BFCL_v4_multi_turn_base.json",
+  "upstream_revision": "f7cf735",
+  "selection": {
+    "method": "All 200 tasks of the category in the official file order.",
+    "population": 200,
+    "quota": 200
+  },
+  "metric": "Official BFCL multi-turn accuracy (bfcl_eval multi_turn_runner / multi_turn_checker).",
+  "models": {
+    "small": [
+      {
+        "id": "ibm-granite/granite-4.2-8b",
+        "profile": "granite-4.2-8b"
+      },
+      {
+        "id": "IFM/K2-Horizon-7B",
+        "profile": "k2-horizon-7b"
+      },
+      {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+        "profile": "nemotron-bolt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "multi_turn_base_0",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_1",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_2",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_3",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_4",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_5",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_6",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_7",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_8",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_9",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_10",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_11",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_12",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_13",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_14",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_15",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_16",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_17",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_18",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_19",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_20",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_21",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_22",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_23",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_24",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_25",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_26",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_27",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_28",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_29",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_30",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_31",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_32",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_33",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_34",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_35",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_36",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_37",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_38",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_39",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_40",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_41",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_42",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_43",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_44",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_45",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_46",
+      "stratum": "1"
+    },
+    {
+      "task_id": "multi_turn_base_47",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_48",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_49",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_50",
+      "stratum": "1"
+    },
+    {
+      "task_id": "multi_turn_base_51",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_52",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_53",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_54",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_55",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_56",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_57",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_58",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_59",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_60",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_61",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_62",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_63",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_64",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_65",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_66",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_67",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_68",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_69",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_70",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_71",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_72",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_73",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_74",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_75",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_76",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_77",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_78",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_79",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_80",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_81",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_82",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_83",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_84",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_85",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_86",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_87",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_88",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_89",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_90",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_91",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_92",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_93",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_94",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_95",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_96",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_97",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_98",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_99",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_100",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_101",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_102",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_103",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_104",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_105",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_106",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_107",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_108",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_109",
+      "stratum": "7"
+    },
+    {
+      "task_id": "multi_turn_base_110",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_111",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_112",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_113",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_114",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_115",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_116",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_117",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_118",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_119",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_120",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_121",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_122",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_123",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_124",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_125",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_126",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_127",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_128",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_129",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_130",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_131",
+      "stratum": "7"
+    },
+    {
+      "task_id": "multi_turn_base_132",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_133",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_134",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_135",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_136",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_137",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_138",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_139",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_140",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_141",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_142",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_143",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_144",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_145",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_146",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_147",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_148",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_149",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_150",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_151",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_152",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_153",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_154",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_155",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_156",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_157",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_158",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_159",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_160",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_161",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_162",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_163",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_164",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_165",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_166",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_167",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_168",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_169",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_170",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_171",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_172",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_173",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_174",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_175",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_176",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_177",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_178",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_179",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_180",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_181",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_182",
+      "stratum": "2"
+    },
+    {
+      "task_id": "multi_turn_base_183",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_184",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_185",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_186",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_187",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_188",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_189",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_190",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_191",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_192",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_193",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_194",
+      "stratum": "6"
+    },
+    {
+      "task_id": "multi_turn_base_195",
+      "stratum": "4"
+    },
+    {
+      "task_id": "multi_turn_base_196",
+      "stratum": "5"
+    },
+    {
+      "task_id": "multi_turn_base_197",
+      "stratum": "3"
+    },
+    {
+      "task_id": "multi_turn_base_198",
+      "stratum": "1"
+    },
+    {
+      "task_id": "multi_turn_base_199",
+      "stratum": "5"
+    }
+  ]
+}

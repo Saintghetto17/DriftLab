@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-27",
+  "benchmark": "BrowseComp-Plus",
+  "condition": "clean",
+  "source": "../configs/benchmarks/strata/browsecomp-plus.json",
+  "selection": {
+    "seed": 20261227,
+    "method": "Proportional stratified sampling without replacement. Within each stratum, take the smallest SHA-256 digests of '<seed>:sample:<task_id>'. Order the combined sample by SHA-256 of '<seed>:order:<task_id>'.",
+    "population": {
+      "1-4": 231,
+      "5-6": 251,
+      "7+": 348
+    },
+    "quota": {
+      "1-4": 28,
+      "5-6": 30,
+      "7+": 42
+    }
+  },
+  "models": {
+    "frontier": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "profile": "deepseek-v4.1-flash"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "profile": "glm-5.3-flash"
+      },
+      {
+        "id": "qwen/qwen3.8-flash",
+        "profile": "qwen3.8-flash"
+      }
+    ],
+    "small": [
+      {
+        "id": "ibm-granite/granite-4.2-8b",
+        "profile": "granite-4.2-8b"
+      },
+      {
+        "id": "IFM/K2-Horizon-7B",
+        "profile": "k2-horizon-7b"
+      },
+      {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+        "profile": "nemotron-bolt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "1188",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1239",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "700",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "12",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "665",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "757",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "283",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "159",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "985",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "519",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "540",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "870",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "619",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "785",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "645",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "264",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "413",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "295",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "806",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "558",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1228",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "729",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "571",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "55",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "199",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "171",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "289",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "372",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "196",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1227",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "983",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1005",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1257",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "800",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "270",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "561",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1260",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "630",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "791",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "262",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "840",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "984",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "238",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1128",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "78",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "174",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "928",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "882",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "869",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1000",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "516",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "6",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "449",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "633",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "876",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1081",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "254",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1150",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "221",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1110",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1018",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "393",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "637",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "320",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "125",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "491",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1216",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "490",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1221",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1144",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1119",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "424",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "517",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "581",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1026",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1238",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "1176",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "497",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1016",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "60",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "694",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "897",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "907",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "804",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "250",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "662",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1020",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "788",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "778",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "588",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "36",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1122",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "377",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "893",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "1035",
+      "stratum": "7+"
+    },
+    {
+      "task_id": "910",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1057",
+      "stratum": "1-4"
+    },
+    {
+      "task_id": "723",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "186",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "1105",
+      "stratum": "7+"
+    }
+  ]
+}

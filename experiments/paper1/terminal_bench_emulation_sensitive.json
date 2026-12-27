@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "benchmark": "Terminal-Bench 2.1",
+  "series": "20261227-terminal-bench-full-89",
+  "context": "Task images are amd64-only; the Mac host runs Docker on arm64, so containers run under emulation. Results for these tasks are reported separately from the other 77.",
+  "criteria": {
+    "nested_emulation_or_heavy_build": "The instruction asks to run QEMU or build a large toolchain, so emulation slowdown can exhaust the agent time limit.",
+    "relative_speed_test": "The verifier requires a speedup over a reference measured in the same container; emulation can change relative speed of Python, C and vectorized code.",
+    "absolute_time_test": "The verifier checks wall-clock limits or elapsed time in seconds."
+  },
+  "tasks": {
+    "compile-compcert": "nested_emulation_or_heavy_build",
+    "install-windows-3.11": "nested_emulation_or_heavy_build",
+    "qemu-alpine-ssh": "nested_emulation_or_heavy_build",
+    "qemu-startup": "nested_emulation_or_heavy_build",
+    "largest-eigenval": "relative_speed_test",
+    "portfolio-optimization": "relative_speed_test",
+    "query-optimize": "relative_speed_test",
+    "tune-mjcf": "relative_speed_test",
+    "cancel-async-tasks": "absolute_time_test",
+    "make-doom-for-mips": "absolute_time_test",
+    "make-mips-interpreter": "absolute_time_test",
+    "schemelike-metacircular-eval": "absolute_time_test"
+  }
+}

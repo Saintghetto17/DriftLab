@@ -1,21 +1,43 @@
 # τ-bench 2.0 Retail × малые модели. Короткие текстовые сценарии обслуживания
-# с наблюдаемыми изменениями состояния заказа. В журнале раздельно учитывать
+# с наблюдаемыми изменениями состояния заказа. В журнале раздельно учитываются
 # вызовы оцениваемой модели, симулятора пользователя и судьи.
-# До прогона подключить среду к Strands, закрепить задачи и профили симулятора
-# и судьи. Их вызовы могут требовать отдельного API-доступа.
+# Релиз text-v1, язык en, зафиксированный срез retail_50, одна попытка на задачу.
+# Симулятор и судьи — официальные модели релиза, вызовы идут через OpenRouter:
+# ключа OpenAI нет. Снимок gpt-5.4-mini на OpenRouter совпадает с официальным.
 benchmark: tau-retail
 model_group: small
-runner: strands
-status: adapter_pending
+runner: tau2-strands
+status: pilot
 upstream_revision: v2.0.0
 checkout_path: external/tau-bench
 domain: retail
 language: en
 modality: text
-task_ids: []
+release: text-v1
+task_subset: retail_50
+task_manifest: experiments/paper1/tau2_retail_50.json
+task_ids_source: external/tau-bench/data/tau2/task_subsets/retail_50.json
+trials: 1
+seed: 300
 condition: clean
-endpoint: http://127.0.0.1:18000/v1
+launcher: experiments/configs/benchmarks/tau2-retail.sh
+series_runner: experiments/paper1/run_tau2_series.py
+agent: driftlab.arena.tau2_strands
+endpoint: http://127.0.0.1:18001/v1
+endpoints:
+  granite-4.2-8b: http://127.0.0.1:18001/v1
+  k2-horizon-7b: http://127.0.0.1:18002/v1
+  nemotron-bolt: http://127.0.0.1:18003/v1
 context_window: 32768
-max_output_tokens: 4096
-user_model: null
-judge_model: null
+max_output_tokens: 8192
+temperature: 1.0
+user_model: openrouter/openai/gpt-5.5
+user_model_args:
+  reasoning_effort: low
+communicate_judge: openrouter/openai/gpt-5.5
+communicate_judge_args:
+  reasoning_effort: low
+nl_assertion_judge: openrouter/openai/gpt-5.4-mini
+nl_assertion_judge_args:
+  reasoning_effort: low
+official_nl_assertion_judge: gpt-5.4-mini-2026-03-17

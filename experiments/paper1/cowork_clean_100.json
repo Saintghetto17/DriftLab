@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-27",
+  "benchmark": "Cowork Bench",
+  "condition": "clean",
+  "source": "../configs/benchmarks/strata/cowork.json",
+  "selection": {
+    "seed": 20261227,
+    "method": "Proportional stratified sampling without replacement. Within each stratum, take the smallest SHA-256 digests of '<seed>:sample:<task_id>'. Order the combined sample by SHA-256 of '<seed>:order:<task_id>'.",
+    "population": {
+      "3-4": 120,
+      "5-6": 219,
+      "7-8": 132
+    },
+    "quota": {
+      "3-4": 25,
+      "5-6": 47,
+      "7-8": 28
+    }
+  },
+  "models": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "profile": "deepseek-v4.1-flash"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "profile": "glm-5.3-flash"
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "profile": "qwen3.8-flash"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "pw-sf-hr-dept-efficiency-excel-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "arxiv-latex-review-teamly-word",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-exam-prep-scheduler",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "terminal-sf-sales-pdf-excel-ppt-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "clickhouse-support-coaching-plan-excel-teamly-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "insales-shipping-analysis",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "sf-sales-discount-analysis",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "insales-customer-retention-email",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "rzd-insales-elektrosnab-supplier-visit-spb-kzn-excel-email-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "fetch-arxiv-citation-network-excel-teamly",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-hr-performance-ppt",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "terminal-moex-fetch-gsheet-excel-teamly",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "canvas-grade-summary",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "sf-hr-experience-distribution",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "canvas-grade-report-ppt-email",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "canvas-learning-analytics",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-enrollment-forecast-excel-forms-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "rzd-conference-travel-novgorod-excel-gcal-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "terminal-kulinar-scholarly-excel-word-forms",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "fetch-email-gcal-scheduler-excel-word",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "arxiv-research-landscape-report",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-sales-segment-word",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "terminal-moex-clickhouse-market-correlation-ppt-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "terminal-insales-howtocook-gform-excel-notion",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "yt-fireship-gform-survey-excel-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "moex-macro-investment-report",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-support-resolution-analysis",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "clickhouse-department-budget-analysis",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "terminal-sf-canvas-word-forms-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-sales-product-ranking-ppt",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-risk-intervention-excel-word-gcal-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "yt-fireship-terminal-excel-pdf",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "moex-stock-comparison-word-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-at-risk-intervention",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "support-sla-audit-form",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "fetch-sf-sales-territory-ppt-email-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-ticket-resolution-teamly",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "clickhouse-workforce-compensation-sheet",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "insales-tax-compliance-review",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "canvas-course-comparison-word",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "moex-peer-comparison-excel-ppt-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "scholarly-nlp-survey-word",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "budget-variance-analysis-quarterly",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "arxiv-research-report",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-hr-attrition-forecast-excel-word-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-customer-health-dashboard",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "moex-dividend-analysis-pdf-email",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "sf-hr-experience-teamly",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "clickhouse-hr-performance-review-forms-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "pw-sf-support-escalation-excel-email-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "teamly-forms-gcal-onboarding",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "yt-fireship-canvas-quiz-excel-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "fetch-kulinar-wellness-teamly-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "canvas-course-comparison-excel",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "terminal-canvas-gsheet-word-teamly-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "kulinar-workshop-materials",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "fetch-arxiv-conference-schedule-gcal-teamly",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "rzd-team-retreat-teamly-word-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "insales-category-revenue",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "portfolio-diversification-analysis-engine",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-salary-market-benchmark",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "kulinar-event-registration-forms-gcal-teamly-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-assignment-word-teamly",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "pw-insales-coupon-effectiveness-gsheet-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "insales-fetch-supply-chain-excel-word-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "terminal-clickhouse-moex-excel-ppt-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "insales-customer-spending-report",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "fetch-sf-sales-forecast-ppt-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "fetch-insales-yf-financial-excel-word-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-quality-assurance-survey",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-grade-equity-excel-word-gcal",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-hr-talent-review-excel-word-gcal-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "insales-shipping-zone-gsheet",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "gsheet-insales-inventory",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-assignment-feedback-forms-word",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-hr-salary-overview",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "canvas-course-comparison",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "canvas-grades-gsheet-pdf-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-sales-trend-word-pdf",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "yt-transcript-word-gform",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "customer-satisfaction-analytics-framework",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "moex-options-expiry-monitor",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-sf-skills-gap-excel-word-email",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "yt-channel-comparison-gsheet-word",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "academic-rag-lit-review-ru-arxiv-word-memory",
+      "stratum": "7-8"
+    },
+    {
+      "task_id": "sf-hr-education-skills-forms-excel",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "canvas-quiz-analysis-gsheet-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-sales-regional-summary",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "canvas-curriculum-audit",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-workforce-diversity-review",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "kulinar-ecommerce-bundle",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "insales-low-stock-reorder-gcal-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "insales-review-sentiment-gsheet",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-hr-department-budget",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "yt-veritasium-scholarly-notion-excel",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "insales-order-monthly-ppt-gcal",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "terminal-arxiv-latex-pdf-gsheet-word",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "sf-hr-compensation-pdf-teamly",
+      "stratum": "3-4"
+    },
+    {
+      "task_id": "sf-hr-mentorship-excel-gcal-email",
+      "stratum": "5-6"
+    },
+    {
+      "task_id": "arxiv-lit-review-gsheet",
+      "stratum": "5-6"
+    }
+  ]
+}
