@@ -18,8 +18,8 @@ import json
 from datetime import UTC, datetime
 from pathlib import Path
 
-from strands import Agent, tool
-from strands.types.exceptions import MaxTokensReachedException
+from strands import Agent, tool  # pyright: ignore[reportMissingImports]
+from strands.types.exceptions import MaxTokensReachedException  # pyright: ignore[reportMissingImports]
 
 from driftlab.arena.strands_common import (
     conversation_manager,
@@ -40,6 +40,8 @@ def upstream_prompt(name: str = PROMPT) -> str:
     spec = importlib.util.spec_from_file_location(
         "browsecomp_prompts", UPSTREAM / "search_agent/prompts.py"
     )
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load BrowseComp prompts from {UPSTREAM}")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return getattr(module, name)
@@ -49,8 +51,8 @@ class Searcher:
     """BM25 search returning the fields of the upstream ``search`` tool."""
 
     def __init__(self, index: Path = INDEX):
-        from pyserini.search.lucene import LuceneSearcher
-        from transformers import AutoTokenizer
+        from pyserini.search.lucene import LuceneSearcher  # pyright: ignore[reportMissingImports]
+        from transformers import AutoTokenizer  # pyright: ignore[reportMissingImports]
 
         self.lucene = LuceneSearcher(str(index))
         self.tokenizer = AutoTokenizer.from_pretrained(TOKENIZER)

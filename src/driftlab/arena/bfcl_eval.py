@@ -17,7 +17,7 @@ from driftlab.arena.bfcl_strands import TEST_CATEGORY, fc_handler, import_bfcl
 def sort_key(entry: dict) -> tuple:
     """BFCL's ``sort_key``: entries are ordered by the numeric index of their id."""
     import_bfcl()
-    from bfcl_eval.utils import sort_key as bfcl_sort_key
+    from bfcl_eval.utils import sort_key as bfcl_sort_key  # pyright: ignore[reportMissingImports]
 
     return bfcl_sort_key(entry)
 
@@ -42,8 +42,8 @@ def score_results(
     to ``score_dir`` in the official layout, gives the reason.
     """
     import_bfcl()
-    from bfcl_eval.eval_checker.eval_runner import multi_turn_runner
-    from bfcl_eval.utils import (
+    from bfcl_eval.eval_checker.eval_runner import multi_turn_runner  # pyright: ignore[reportMissingImports]
+    from bfcl_eval.utils import (  # pyright: ignore[reportMissingImports]
         get_directory_structure_by_category,
         load_dataset_entry,
         load_ground_truth_entry,

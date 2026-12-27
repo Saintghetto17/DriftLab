@@ -36,12 +36,12 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from strands import Agent
-from strands.agent.conversation_manager import NullConversationManager
-from strands.hooks import BeforeToolCallEvent
-from strands.tools.executors import SequentialToolExecutor
-from strands.tools.tools import PythonAgentTool
-from strands.types.exceptions import ContextWindowOverflowException, MaxTokensReachedException
+from strands import Agent  # pyright: ignore[reportMissingImports]
+from strands.agent.conversation_manager import NullConversationManager  # pyright: ignore[reportMissingImports]
+from strands.hooks import BeforeToolCallEvent  # pyright: ignore[reportMissingImports]
+from strands.tools.executors import SequentialToolExecutor  # pyright: ignore[reportMissingImports]
+from strands.tools.tools import PythonAgentTool  # pyright: ignore[reportMissingImports]
+from strands.types.exceptions import ContextWindowOverflowException, MaxTokensReachedException  # pyright: ignore[reportMissingImports]
 
 from driftlab.arena.strands_common import make_model, read_usage, serialize
 
@@ -65,9 +65,9 @@ def import_bfcl():
     name = "bfcl_eval.constants.model_config"
     if name not in sys.modules:
         stub = types.ModuleType(name)
-        stub.MODEL_CONFIG_MAPPING = {}
+        stub.__dict__["MODEL_CONFIG_MAPPING"] = {}
         sys.modules[name] = stub
-    import bfcl_eval
+    import bfcl_eval  # pyright: ignore[reportMissingImports]
 
     return bfcl_eval
 
@@ -75,7 +75,7 @@ def import_bfcl():
 def fc_handler():
     """The decoder of BFCL's OpenAI Chat Completions FC handler, without an API client."""
     import_bfcl()
-    from bfcl_eval.model_handler.api_inference.openai_completion import OpenAICompletionsHandler
+    from bfcl_eval.model_handler.api_inference.openai_completion import OpenAICompletionsHandler  # pyright: ignore[reportMissingImports]
 
     handler = OpenAICompletionsHandler.__new__(OpenAICompletionsHandler)
     handler.is_fc_model = True
@@ -85,23 +85,23 @@ def fc_handler():
 def load_tasks(category: str = TEST_CATEGORY) -> list[dict]:
     """Test entries exactly as ``bfcl generate`` loads them, in the official order."""
     import_bfcl()
-    from bfcl_eval.utils import load_dataset_entry
+    from bfcl_eval.utils import load_dataset_entry  # pyright: ignore[reportMissingImports]
 
     return load_dataset_entry(category)
 
 
 def load_ground_truth(category: str = TEST_CATEGORY) -> dict[str, list[list[str]]]:
     import_bfcl()
-    from bfcl_eval.utils import load_ground_truth_entry
+    from bfcl_eval.utils import load_ground_truth_entry  # pyright: ignore[reportMissingImports]
 
     return {row["id"]: row["ground_truth"] for row in load_ground_truth_entry(category)}
 
 
 def bfcl_tools(entry: dict) -> list[dict]:
     import_bfcl()
-    from bfcl_eval.constants.enums import ModelStyle
-    from bfcl_eval.constants.type_mappings import GORILLA_TO_OPENAPI
-    from bfcl_eval.model_handler.utils import convert_to_tool
+    from bfcl_eval.constants.enums import ModelStyle  # pyright: ignore[reportMissingImports]
+    from bfcl_eval.constants.type_mappings import GORILLA_TO_OPENAPI  # pyright: ignore[reportMissingImports]
+    from bfcl_eval.model_handler.utils import convert_to_tool  # pyright: ignore[reportMissingImports]
 
     return convert_to_tool(entry["function"], GORILLA_TO_OPENAPI, ModelStyle.OPENAI_COMPLETIONS)
 
@@ -111,8 +111,8 @@ class Episode:
 
     def __init__(self, entry: dict, instance_key: str):
         import_bfcl()
-        from bfcl_eval.constants.default_prompts import MAXIMUM_STEP_LIMIT
-        from bfcl_eval.eval_checker.multi_turn_eval import multi_turn_utils
+        from bfcl_eval.constants.default_prompts import MAXIMUM_STEP_LIMIT  # pyright: ignore[reportMissingImports]
+        from bfcl_eval.eval_checker.multi_turn_eval import multi_turn_utils  # pyright: ignore[reportMissingImports]
 
         self.entry = entry
         self.category = entry["id"].rsplit("_", 1)[0]
@@ -150,7 +150,7 @@ class Episode:
 
     def log_state(self) -> None:
         import_bfcl()
-        from bfcl_eval.constants.executable_backend_config import (
+        from bfcl_eval.constants.executable_backend_config import (  # pyright: ignore[reportMissingImports]
             OMIT_STATE_INFO_CLASSES,
             STATELESS_CLASSES,
         )
@@ -195,6 +195,8 @@ class Episode:
         self, calls: list[tuple[str, str, str]], text: str, usage: dict, latency: float
     ) -> None:
         """Register one model response (one BFCL step) and prepare its executions."""
+        if self.turn_log is None:
+            raise RuntimeError("Start a BFCL turn before recording a response")
         response: list[dict] | str = [{name: raw} for _, name, raw in calls] if calls else text
         self.result[-1].append(response)
         self.input_tokens[-1].append(usage.get("inputTokens", 0))
@@ -242,6 +244,8 @@ class Episode:
         queue = self.pending.get(tool_use["toolUseId"])
         if not queue:
             return NOT_EXECUTED
+        if self.step_log is None:
+            raise RuntimeError("Record a BFCL response before executing tools")
         result = self.execute([queue.popleft()])[0]
         self.step_log.append({"role": "tool", "content": result})
         if self.force_quit and not any(self.pending.values()):
@@ -319,7 +323,10 @@ def wire_model(model, episode: Episode, tools: list[dict]):
                 usage = chunk["metadata"].get("usage", {})
             yield chunk
         episode.record_response(
-            [tuple(call) for call in calls], "".join(text), usage, time.monotonic() - started
+            [(uid, name, raw) for uid, name, raw in calls],
+            "".join(text),
+            usage,
+            time.monotonic() - started,
         )
 
     model.format_request = bfcl_format_request
@@ -416,6 +423,6 @@ async def run_task(
             json.dumps(trajectory, ensure_ascii=False, indent=2) + "\n"
         )
     # As in BFCL's write(): environment objects in the state log become their repr.
-    from bfcl_eval.utils import make_json_serializable
+    from bfcl_eval.utils import make_json_serializable  # pyright: ignore[reportMissingImports]
 
     return make_json_serializable(episode.entry_record(error))

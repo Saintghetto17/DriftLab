@@ -15,8 +15,8 @@ import sys
 import types
 from pathlib import Path
 
-from strands import Agent, tool
-from strands.agent.conversation_manager.summarizing_conversation_manager import (
+from strands import Agent, tool  # pyright: ignore[reportMissingImports]
+from strands.agent.conversation_manager.summarizing_conversation_manager import (  # pyright: ignore[reportMissingImports]
     DEFAULT_SUMMARIZATION_PROMPT,
     SummarizingConversationManager,
 )

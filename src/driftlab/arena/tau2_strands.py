@@ -26,8 +26,8 @@ import time
 from datetime import UTC, datetime
 from pathlib import Path
 
-from tau2.agent.llm_agent import LLMAgent
-from tau2.data_model.message import (
+from tau2.agent.llm_agent import LLMAgent  # pyright: ignore[reportMissingImports]
+from tau2.data_model.message import (  # pyright: ignore[reportMissingImports]
     AssistantMessage,
     MultiToolMessage,
     SystemMessage,
@@ -35,7 +35,7 @@ from tau2.data_model.message import (
     ToolMessage,
     UserMessage,
 )
-from tau2.registry import registry
+from tau2.registry import registry  # pyright: ignore[reportMissingImports]
 
 from driftlab.arena.strands_common import make_model
 
