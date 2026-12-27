@@ -8,6 +8,8 @@ build/
 *.egg-info/
 .DS_Store
 .env
+.env.*
+!.env.example
 
 # research outputs: trajectories, results, checkpoints are not versioned
 runs/
@@ -19,3 +21,13 @@ checkpoints/
 # third-party benchmarks are cloned locally, not versioned
 external/*
 !external/.gitkeep
+
+# Local task exports and documents containing benchmark examples.
+# Keep the ID-only selection manifests under experiments/paper1 versioned.
+/experiments/**/tasks/
+/experiments/**/task_data/
+/experiments/**/groundtruth_workspace/
+/experiments/**/instruction.md
+/experiments/paper1/benchmarks_examples.ipynb
+/experiments/paper1/benchmarks_overview.pdf
+.ipynb_checkpoints/
